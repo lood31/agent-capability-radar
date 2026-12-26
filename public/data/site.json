@@ -1,6 +1,6 @@
 {
   "schema_version": "1.4",
-  "generated_at": "2026-12-25T22:51:01.653451Z",
+  "generated_at": "2026-12-26T05:49:33.978531Z",
   "collection_status": "live",
   "windows": {
     "new_projects_days": 30
@@ -39,9 +39,9 @@
         "windows"
       ],
       "license": "MIT",
-      "stars": 43613,
-      "forks": 7255,
-      "open_issues": 2614,
+      "stars": 43813,
+      "forks": 7280,
+      "open_issues": 2654,
       "created_at": "2026-12-15T00:03:35Z",
       "pushed_at": "2026-12-25T15:41:19Z",
       "content_type": "MCP Server",
@@ -97,7 +97,7 @@
       "fit_score": 76,
       "recommendation_score": 90,
       "score_breakdown": {
-        "growth": 99,
+        "growth": 98,
         "heat": 92,
         "activity": 100,
         "community": 96,
@@ -105,7 +105,7 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 1281,
+        "day_1": 1161,
         "day_7": null,
         "day_30": null,
         "percent_7": null,
@@ -116,7 +116,8 @@
           40143,
           41559,
           42652,
-          43613
+          43613,
+          43813
         ]
       },
       "recommendation_reasons": [
@@ -142,7 +143,7 @@
       "content_url": "data/projects/1497050842.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -166,9 +167,9 @@
         "llm"
       ],
       "license": "AGPL-3.0",
-      "stars": 77540,
-      "forks": 3220,
-      "open_issues": 2149,
+      "stars": 78230,
+      "forks": 3258,
+      "open_issues": 2168,
       "created_at": "2026-10-25T08:09:52Z",
       "pushed_at": "2026-12-24T19:10:15Z",
       "content_type": "MCP Server",
@@ -231,12 +232,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 3020,
-        "day_7": 14015,
-        "day_30": 45600,
-        "percent_7": 22.06,
+        "day_1": 2967,
+        "day_7": 14259,
+        "day_30": 46290,
+        "percent_7": 22.29,
         "sparkline": [
-          32640,
           33278,
           33899,
           34550,
@@ -265,14 +265,15 @@
           70338,
           71324,
           75263,
-          77540
+          77540,
+          78230
         ]
       },
       "recommendation_reasons": [
         "提供 MCP Server，可直接接入 Agent",
         "适合论文检索与阅读",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 14,015 Stars"
+        "过去 7 天新增 14,259 Stars"
       ],
       "classification_evidence": [
         "生态层: Agents",
@@ -291,7 +292,7 @@
       "content_url": "data/projects/1432967563.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -312,9 +313,9 @@
         "step"
       ],
       "license": "GPL-3.0",
-      "stars": 38386,
-      "forks": 2947,
-      "open_issues": 240,
+      "stars": 38692,
+      "forks": 2988,
+      "open_issues": 254,
       "created_at": "2026-12-02T18:09:07Z",
       "pushed_at": "2026-12-25T08:10:52Z",
       "content_type": "MCP Server",
@@ -380,10 +381,10 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 1099,
-        "day_7": 6152,
+        "day_1": 1178,
+        "day_7": 6234,
         "day_30": null,
-        "percent_7": 19.09,
+        "percent_7": 19.21,
         "sparkline": [
           32234,
           33093,
@@ -392,14 +393,15 @@
           36056,
           36817,
           37514,
-          38386
+          38386,
+          38692
         ]
       },
       "recommendation_reasons": [
         "提供 MCP Server，可直接接入 Agent",
         "适合研究数据与复现",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 6,152 Stars"
+        "过去 7 天新增 6,234 Stars"
       ],
       "classification_evidence": [
         "生态层: MCP & Connectors",
@@ -418,7 +420,7 @@
       "content_url": "data/projects/1481116531.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -451,9 +453,9 @@
         "tree-sitter"
       ],
       "license": "Apache-2.0",
-      "stars": 164955,
-      "forks": 15949,
-      "open_issues": 2083,
+      "stars": 165015,
+      "forks": 15953,
+      "open_issues": 2082,
       "created_at": "2026-04-03T15:49:07Z",
       "pushed_at": "2026-12-23T23:33:17Z",
       "content_type": "Skill Pack",
@@ -514,18 +516,17 @@
       "score_breakdown": {
         "growth": 53,
         "heat": 99,
-        "activity": 98,
+        "activity": 96,
         "community": 100,
         "completeness": 100,
         "penalty": 0
       },
       "growth": {
-        "day_1": 392,
-        "day_7": 2503,
-        "day_30": 11615,
+        "day_1": 350,
+        "day_7": 2501,
+        "day_30": 11675,
         "percent_7": 1.54,
         "sparkline": [
-          153815,
           154235,
           154547,
           154935,
@@ -554,14 +555,15 @@
           163994,
           164362,
           164665,
-          164955
+          164955,
+          165015
         ]
       },
       "recommendation_reasons": [
         "适合文献与引用管理",
         "支持本地或自托管运行",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 2,503 Stars"
+        "过去 7 天新增 2,501 Stars"
       ],
       "classification_evidence": [
         "生态层: Skills & Plugins",
@@ -580,7 +582,7 @@
       "content_url": "data/projects/1200597263.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -613,9 +615,9 @@
         "skill-library"
       ],
       "license": "MIT",
-      "stars": 55059,
-      "forks": 7880,
-      "open_issues": 4,
+      "stars": 55088,
+      "forks": 7884,
+      "open_issues": 8,
       "created_at": "2026-01-14T17:48:09Z",
       "pushed_at": "2026-12-25T19:39:56Z",
       "content_type": "MCP Server",
@@ -668,11 +670,11 @@
       "local_first": false,
       "external_service_required": false,
       "setup_level": "easy",
-      "quality_score": 87,
+      "quality_score": 88,
       "fit_score": 86,
       "recommendation_score": 87,
       "score_breakdown": {
-        "growth": 64,
+        "growth": 65,
         "heat": 94,
         "activity": 100,
         "community": 97,
@@ -680,12 +682,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 224,
-        "day_7": 3314,
-        "day_30": 4738,
-        "percent_7": 6.4,
+        "day_1": 182,
+        "day_7": 3321,
+        "day_30": 4767,
+        "percent_7": 6.42,
         "sparkline": [
-          50393,
           50449,
           50484,
           50557,
@@ -714,13 +715,14 @@
           54191,
           54678,
           54906,
-          55059
+          55059,
+          55088
         ]
       },
       "recommendation_reasons": [
         "提供 MCP Server，可直接接入 Agent",
         "适合文献与引用管理",
-        "过去 7 天新增 3,314 Stars",
+        "过去 7 天新增 3,321 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -740,7 +742,7 @@
       "content_url": "data/projects/1134426800.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -773,8 +775,8 @@
         "youtube"
       ],
       "license": "MIT",
-      "stars": 87594,
-      "forks": 7792,
+      "stars": 87666,
+      "forks": 7794,
       "open_issues": 49,
       "created_at": "2026-01-23T20:37:37Z",
       "pushed_at": "2026-12-25T06:28:21Z",
@@ -836,7 +838,7 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 330,
+        "day_1": 317,
         "day_7": null,
         "day_30": null,
         "percent_7": null,
@@ -847,7 +849,8 @@
           86799,
           87090,
           87349,
-          87594
+          87594,
+          87666
         ]
       },
       "recommendation_reasons": [
@@ -872,7 +875,7 @@
       "content_url": "data/projects/1140843380.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -899,11 +902,11 @@
         "qwen"
       ],
       "license": "MIT",
-      "stars": 191400,
-      "forks": 19893,
-      "open_issues": 5370,
+      "stars": 191428,
+      "forks": 19896,
+      "open_issues": 5364,
       "created_at": "2023-06-26T19:39:32Z",
-      "pushed_at": "2026-12-25T22:48:23Z",
+      "pushed_at": "2026-12-26T05:46:45Z",
       "content_type": "浏览器扩展",
       "ecosystem_layer": "Infrastructure",
       "project_subtype": "Evaluation & Observability",
@@ -972,11 +975,10 @@
       },
       "growth": {
         "day_1": 136,
-        "day_7": 755,
-        "day_30": 3279,
+        "day_7": 764,
+        "day_30": 3307,
         "percent_7": 0.4,
         "sparkline": [
-          188231,
           188327,
           188399,
           188518,
@@ -1005,14 +1007,15 @@
           191083,
           191208,
           191292,
-          191400
+          191400,
+          191428
         ]
       },
       "recommendation_reasons": [
         "适合知识与笔记整理",
         "支持本地或自托管运行",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 755 Stars"
+        "过去 7 天新增 764 Stars"
       ],
       "classification_evidence": [
         "生态层: Infrastructure",
@@ -1031,7 +1034,7 @@
       "content_url": "data/projects/658928958.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -1064,8 +1067,8 @@
         "security-automation"
       ],
       "license": "Apache-2.0",
-      "stars": 82180,
-      "forks": 9649,
+      "stars": 82212,
+      "forks": 9659,
       "open_issues": 786,
       "created_at": "2025-08-05T21:28:30Z",
       "pushed_at": "2026-12-24T18:17:07Z",
@@ -1135,12 +1138,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 188,
-        "day_7": 1163,
-        "day_30": 4606,
-        "percent_7": 1.44,
+        "day_1": 152,
+        "day_7": 1157,
+        "day_30": 4638,
+        "percent_7": 1.43,
         "sparkline": [
-          77785,
           77991,
           78136,
           78256,
@@ -1169,14 +1171,15 @@
           81731,
           81903,
           82060,
-          82180
+          82180,
+          82212
         ]
       },
       "recommendation_reasons": [
         "提供 MCP Server，可直接接入 Agent",
         "适合知识与笔记整理",
         "支持本地或自托管运行",
-        "过去 7 天新增 1,163 Stars"
+        "过去 7 天新增 1,157 Stars"
       ],
       "classification_evidence": [
         "生态层: MCP & Connectors",
@@ -1195,7 +1198,7 @@
       "content_url": "data/projects/1032808806.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -1228,11 +1231,11 @@
         "visualization"
       ],
       "license": "Apache-2.0",
-      "stars": 114086,
+      "stars": 114151,
       "forks": 7835,
-      "open_issues": 410,
+      "open_issues": 395,
       "created_at": "2026-04-15T05:27:37Z",
-      "pushed_at": "2026-12-25T03:05:38Z",
+      "pushed_at": "2026-12-26T04:12:47Z",
       "content_type": "Skill Pack",
       "ecosystem_layer": "Skills & Plugins",
       "project_subtype": "Agent Skill",
@@ -1294,12 +1297,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 254,
-        "day_7": 1947,
-        "day_30": 14201,
-        "percent_7": 1.74,
+        "day_1": 253,
+        "day_7": 1962,
+        "day_30": 14266,
+        "percent_7": 1.75,
         "sparkline": [
-          100528,
           100933,
           101195,
           101414,
@@ -1328,13 +1330,14 @@
           113395,
           113686,
           113898,
-          114086
+          114086,
+          114151
         ]
       },
       "recommendation_reasons": [
         "适合文献与引用管理",
         "支持本地或自托管运行",
-        "过去 7 天新增 1,947 Stars",
+        "过去 7 天新增 1,962 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -1354,7 +1357,7 @@
       "content_url": "data/projects/1211139949.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -1387,11 +1390,11 @@
         "video-generation"
       ],
       "license": "Apache-2.0",
-      "stars": 113834,
-      "forks": 10787,
-      "open_issues": 351,
+      "stars": 113961,
+      "forks": 10813,
+      "open_issues": 360,
       "created_at": "2026-03-10T01:51:06Z",
-      "pushed_at": "2026-12-25T22:50:48Z",
+      "pushed_at": "2026-12-26T05:49:40Z",
       "content_type": "Skill Pack",
       "ecosystem_layer": "Skills & Plugins",
       "project_subtype": "Agent Skill",
@@ -1451,12 +1454,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 588,
-        "day_7": 3731,
-        "day_30": 23729,
+        "day_1": 558,
+        "day_7": 3732,
+        "day_30": 23856,
         "percent_7": 3.39,
         "sparkline": [
-          90786,
           91461,
           92007,
           92610,
@@ -1485,13 +1487,14 @@
           112156,
           112857,
           113403,
-          113834
+          113834,
+          113961
         ]
       },
       "recommendation_reasons": [
         "适合论文检索与阅读",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 3,731 Stars",
+        "过去 7 天新增 3,732 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -1511,7 +1514,7 @@
       "content_url": "data/projects/1177402105.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -1541,9 +1544,9 @@
         "vibe-coding"
       ],
       "license": "MIT",
-      "stars": 97661,
-      "forks": 8282,
-      "open_issues": 339,
+      "stars": 97690,
+      "forks": 8285,
+      "open_issues": 342,
       "created_at": "2026-03-15T02:30:51Z",
       "pushed_at": "2026-12-23T15:38:47Z",
       "content_type": "MCP Server",
@@ -1607,12 +1610,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 137,
-        "day_7": 708,
-        "day_30": 3256,
-        "percent_7": 0.73,
+        "day_1": 125,
+        "day_7": 714,
+        "day_30": 3285,
+        "percent_7": 0.74,
         "sparkline": [
-          94589,
           94703,
           94804,
           94907,
@@ -1641,21 +1643,22 @@
           97393,
           97481,
           97565,
-          97661
+          97661,
+          97690
         ]
       },
       "recommendation_reasons": [
         "提供 MCP Server，可直接接入 Agent",
         "适合知识与笔记整理",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 708 Stars"
+        "过去 7 天新增 714 Stars"
       ],
       "classification_evidence": [
         "生态层: Skills & Plugins",
         "项目类型: Agent Skill",
+        "命中 agent memory",
         "命中 knowledge base",
         "命中 knowledge graph",
-        "命中 knowledge base",
         "Topics: antigravity-skills, business-knowledge, claude-code, claude-skills"
       ],
       "readme_excerpt": "Turn any codebase, knowledge base, or docs into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Devin, Codex, Cursor, Copilot, Gemini CLI, and more.\n\n> [!TIP] > **New: Understand Anything Cloud.** Analyze once, then share the graph as a link or keep one private map for your whole team with /understand-publish. Teammates open it without running the analysis again. Plans start at $5/month. See plans →",
@@ -1667,7 +1670,7 @@
       "content_url": "data/projects/1182081931.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -1700,11 +1703,11 @@
         "resume"
       ],
       "license": "MIT",
-      "stars": 90635,
-      "forks": 16377,
-      "open_issues": 947,
+      "stars": 90680,
+      "forks": 16383,
+      "open_issues": 948,
       "created_at": "2026-04-04T18:21:18Z",
-      "pushed_at": "2026-12-24T19:29:32Z",
+      "pushed_at": "2026-12-26T01:34:35Z",
       "content_type": "Skill Pack",
       "ecosystem_layer": "Skills & Plugins",
       "project_subtype": "Agent Skill",
@@ -1754,18 +1757,17 @@
       "score_breakdown": {
         "growth": 48,
         "heat": 99,
-        "activity": 98,
+        "activity": 100,
         "community": 100,
         "completeness": 100,
         "penalty": 0
       },
       "growth": {
-        "day_1": 205,
-        "day_7": 1268,
-        "day_30": 5805,
-        "percent_7": 1.42,
+        "day_1": 188,
+        "day_7": 1286,
+        "day_30": 5850,
+        "percent_7": 1.44,
         "sparkline": [
-          85045,
           85215,
           85355,
           85511,
@@ -1794,12 +1796,13 @@
           90104,
           90285,
           90492,
-          90635
+          90635,
+          90680
         ]
       },
       "recommendation_reasons": [
         "支持本地或自托管运行",
-        "过去 7 天新增 1,268 Stars",
+        "过去 7 天新增 1,286 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -1818,7 +1821,7 @@
       "content_url": "data/projects/1201476594.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -1840,11 +1843,11 @@
         "rag"
       ],
       "license": "Apache-2.0",
-      "stars": 69212,
+      "stars": 69238,
       "forks": 8395,
-      "open_issues": 597,
+      "open_issues": 598,
       "created_at": "2025-12-28T15:35:54Z",
-      "pushed_at": "2026-12-25T13:00:52Z",
+      "pushed_at": "2026-12-26T04:57:26Z",
       "content_type": "MCP Server",
       "ecosystem_layer": "Agents",
       "project_subtype": "Research & Science Agent",
@@ -1914,8 +1917,8 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 190,
-        "day_7": 1056,
+        "day_1": 169,
+        "day_7": 1054,
         "day_30": null,
         "percent_7": 1.55,
         "sparkline": [
@@ -1940,14 +1943,15 @@
           68773,
           68913,
           69069,
-          69212
+          69212,
+          69238
         ]
       },
       "recommendation_reasons": [
         "提供 MCP Server，可直接接入 Agent",
         "适合论文检索与阅读",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 1,056 Stars"
+        "过去 7 天新增 1,054 Stars"
       ],
       "classification_evidence": [
         "生态层: Agents",
@@ -1966,7 +1970,7 @@
       "content_url": "data/projects/1124219907.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -1999,11 +2003,11 @@
         "workflow-automation"
       ],
       "license": "MIT",
-      "stars": 124372,
-      "forks": 20763,
-      "open_issues": 6959,
+      "stars": 124426,
+      "forks": 20774,
+      "open_issues": 6951,
       "created_at": "2026-03-02T15:01:51Z",
-      "pushed_at": "2026-12-25T22:50:10Z",
+      "pushed_at": "2026-12-26T05:22:41Z",
       "content_type": "MCP Server",
       "ecosystem_layer": "Skills & Plugins",
       "project_subtype": "Agent Skill",
@@ -2066,12 +2070,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 287,
-        "day_7": 1456,
-        "day_30": 7353,
-        "percent_7": 1.18,
+        "day_1": 261,
+        "day_7": 1463,
+        "day_30": 7407,
+        "percent_7": 1.19,
         "sparkline": [
-          117361,
           117579,
           117849,
           118176,
@@ -2100,13 +2103,14 @@
           123749,
           123950,
           124165,
-          124372
+          124372,
+          124426
         ]
       },
       "recommendation_reasons": [
         "提供 MCP Server，可直接接入 Agent",
         "适合论文检索与阅读",
-        "过去 7 天新增 1,456 Stars",
+        "过去 7 天新增 1,463 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -2126,7 +2130,7 @@
       "content_url": "data/projects/1170821064.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -2159,11 +2163,11 @@
         "zed-extension"
       ],
       "license": "NOASSERTION",
-      "stars": 44487,
-      "forks": 2926,
-      "open_issues": 41,
+      "stars": 44524,
+      "forks": 2929,
+      "open_issues": 43,
       "created_at": "2026-02-23T05:56:28Z",
-      "pushed_at": "2026-12-25T19:20:40Z",
+      "pushed_at": "2026-12-26T03:25:16Z",
       "content_type": "MCP Server",
       "ecosystem_layer": "MCP & Connectors",
       "project_subtype": "MCP Server",
@@ -2216,7 +2220,7 @@
       "fit_score": 80,
       "recommendation_score": 82,
       "score_breakdown": {
-        "growth": 58,
+        "growth": 57,
         "heat": 90,
         "activity": 100,
         "community": 89,
@@ -2224,12 +2228,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 222,
-        "day_7": 2005,
-        "day_30": 10004,
-        "percent_7": 4.72,
+        "day_1": 201,
+        "day_7": 1939,
+        "day_30": 10041,
+        "percent_7": 4.55,
         "sparkline": [
-          34524,
           34547,
           34559,
           34596,
@@ -2258,14 +2261,15 @@
           43921,
           44144,
           44323,
-          44487
+          44487,
+          44524
         ]
       },
       "recommendation_reasons": [
         "提供 MCP Server，可直接接入 Agent",
         "支持本地或自托管运行",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 2,005 Stars"
+        "过去 7 天新增 1,939 Stars"
       ],
       "classification_evidence": [
         "生态层: MCP & Connectors",
@@ -2278,13 +2282,13 @@
       "readme_excerpt": "**A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever.**\n\nAgents installing this repo: read install.md.",
       "readme_language": "en",
       "readme_url": "https://github.com/mksglu/context-mode#readme",
-      "readme_hash": "83805c81640ff356342203409697e6891979c79479702f1be6ec160930aed822",
+      "readme_hash": "4cf93e6c3d40268d5d99e5ff90da3df5de299ea91d103fa8fa6b98feea5fabf7",
       "summary_model": null,
       "summary_updated_at": null,
       "content_url": "data/projects/1164477708.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -2307,9 +2311,9 @@
         "trading"
       ],
       "license": "MIT",
-      "stars": 43720,
-      "forks": 6865,
-      "open_issues": 107,
+      "stars": 43769,
+      "forks": 6870,
+      "open_issues": 108,
       "created_at": "2026-04-01T09:52:20Z",
       "pushed_at": "2026-12-24T16:55:41Z",
       "content_type": "可运行工具",
@@ -2360,7 +2364,7 @@
       "fit_score": 71,
       "recommendation_score": 82,
       "score_breakdown": {
-        "growth": 69,
+        "growth": 70,
         "heat": 92,
         "activity": 98,
         "community": 96,
@@ -2368,12 +2372,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 409,
-        "day_7": 3469,
-        "day_30": 4804,
-        "percent_7": 8.62,
+        "day_1": 364,
+        "day_7": 3504,
+        "day_30": 4853,
+        "percent_7": 8.7,
         "sparkline": [
-          38986,
           39075,
           39177,
           39306,
@@ -2402,13 +2405,14 @@
           42372,
           43118,
           43405,
-          43720
+          43720,
+          43769
         ]
       },
       "recommendation_reasons": [
         "适合论文检索与阅读",
         "支持本地或自托管运行",
-        "过去 7 天新增 3,469 Stars",
+        "过去 7 天新增 3,504 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -2427,7 +2431,7 @@
       "content_url": "data/projects/1198306812.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -2458,11 +2462,11 @@
         "web-scraping"
       ],
       "license": "MIT",
-      "stars": 124355,
-      "forks": 13965,
-      "open_issues": 578,
+      "stars": 124370,
+      "forks": 13969,
+      "open_issues": 551,
       "created_at": "2024-10-31T16:00:56Z",
-      "pushed_at": "2026-12-25T22:32:09Z",
+      "pushed_at": "2026-12-26T00:12:34Z",
       "content_type": "MCP Server",
       "ecosystem_layer": "Agents",
       "project_subtype": "Computer Use Agent",
@@ -2524,12 +2528,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 97,
-        "day_7": 511,
-        "day_30": 2293,
+        "day_1": 87,
+        "day_7": 504,
+        "day_30": 2308,
         "percent_7": 0.41,
         "sparkline": [
-          122146,
           122226,
           122270,
           122346,
@@ -2558,7 +2561,8 @@
           124135,
           124212,
           124283,
-          124355
+          124355,
+          124370
         ]
       },
       "recommendation_reasons": [
@@ -2584,7 +2588,7 @@
       "content_url": "data/projects/881458615.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -2613,9 +2617,9 @@
         "search-harness"
       ],
       "license": "Apache-2.0",
-      "stars": 95893,
-      "forks": 11724,
-      "open_issues": 1241,
+      "stars": 95901,
+      "forks": 11728,
+      "open_issues": 1249,
       "created_at": "2023-12-12T06:13:13Z",
       "pushed_at": "2026-12-25T13:25:44Z",
       "content_type": "Skill Pack",
@@ -2681,10 +2685,10 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 39,
-        "day_7": 216,
+        "day_1": 42,
+        "day_7": 213,
         "day_30": null,
-        "percent_7": 0.23,
+        "percent_7": 0.22,
         "sparkline": [
           95083,
           95172,
@@ -2708,13 +2712,14 @@
           95797,
           95829,
           95859,
-          95893
+          95893,
+          95901
         ]
       },
       "recommendation_reasons": [
         "适合文献与引用管理",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 216 Stars",
+        "过去 7 天新增 213 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -2734,7 +2739,7 @@
       "content_url": "data/projects/730534580.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -2765,11 +2770,11 @@
         "typescript"
       ],
       "license": "MIT",
-      "stars": 86789,
+      "stars": 86793,
       "forks": 12386,
-      "open_issues": 1174,
+      "open_issues": 1180,
       "created_at": "2025-05-07T02:50:19Z",
-      "pushed_at": "2026-12-25T16:20:32Z",
+      "pushed_at": "2026-12-26T03:10:14Z",
       "content_type": "MCP Server",
       "ecosystem_layer": "Infrastructure",
       "project_subtype": "Safety & Sandbox",
@@ -2834,12 +2839,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 33,
-        "day_7": 185,
-        "day_30": 989,
+        "day_1": 31,
+        "day_7": 183,
+        "day_30": 993,
         "percent_7": 0.21,
         "sparkline": [
-          85851,
           85877,
           85900,
           85954,
@@ -2868,14 +2872,15 @@
           86708,
           86740,
           86762,
-          86789
+          86789,
+          86793
         ]
       },
       "recommendation_reasons": [
         "提供 MCP Server，可直接接入 Agent",
         "适合文献与引用管理",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 185 Stars"
+        "过去 7 天新增 183 Stars"
       ],
       "classification_evidence": [
         "生态层: Infrastructure",
@@ -2894,7 +2899,7 @@
       "content_url": "data/projects/979115477.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -2927,11 +2932,11 @@
         "workflow-automation"
       ],
       "license": "NOASSERTION",
-      "stars": 215545,
-      "forks": 61997,
-      "open_issues": 1169,
+      "stars": 215567,
+      "forks": 62002,
+      "open_issues": 1177,
       "created_at": "2019-06-22T09:24:21Z",
-      "pushed_at": "2026-12-25T21:53:52Z",
+      "pushed_at": "2026-12-26T02:36:33Z",
       "content_type": "MCP Server",
       "ecosystem_layer": "Infrastructure",
       "project_subtype": "Automation & Orchestration",
@@ -2987,12 +2992,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 197,
-        "day_7": 949,
-        "day_30": 3419,
+        "day_1": 155,
+        "day_7": 950,
+        "day_30": 3441,
         "percent_7": 0.44,
         "sparkline": [
-          212281,
           212396,
           212368,
           212477,
@@ -3021,13 +3025,14 @@
           214992,
           215099,
           215412,
-          215545
+          215545,
+          215567
         ]
       },
       "recommendation_reasons": [
         "提供 MCP Server，可直接接入 Agent",
         "支持本地或自托管运行",
-        "过去 7 天新增 949 Stars",
+        "过去 7 天新增 950 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -3047,7 +3052,7 @@
       "summary_status": "ready",
       "guide_source": "manual",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z"
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z"
     },
     {
       "id": 1075372545,
@@ -3058,11 +3063,11 @@
       "language": "Shell",
       "topics": [],
       "license": "MIT",
-      "stars": 178044,
-      "forks": 29134,
-      "open_issues": 300,
+      "stars": 178116,
+      "forks": 29148,
+      "open_issues": 299,
       "created_at": "2025-10-13T12:12:29Z",
-      "pushed_at": "2026-12-25T08:06:31Z",
+      "pushed_at": "2026-12-26T03:01:28Z",
       "content_type": "可运行工具",
       "ecosystem_layer": "Infrastructure",
       "project_subtype": "Safety & Sandbox",
@@ -3125,12 +3130,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 279,
-        "day_7": 1224,
-        "day_30": 7796,
-        "percent_7": 0.69,
+        "day_1": 255,
+        "day_7": 1263,
+        "day_30": 7868,
+        "percent_7": 0.71,
         "sparkline": [
-          170410,
           170621,
           170913,
           171654,
@@ -3159,13 +3163,14 @@
           177367,
           177532,
           177861,
-          178044
+          178044,
+          178116
         ]
       },
       "recommendation_reasons": [
         "支持本地或自托管运行",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 1,224 Stars",
+        "过去 7 天新增 1,263 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -3178,13 +3183,13 @@
       "readme_excerpt": "🎭 The Agency: AI Specialists Ready to Transform Your Workflow\n\n> **A complete AI agency at your fingertips** - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "readme_language": "en",
       "readme_url": "https://github.com/msitarzewski/agency-agents#readme",
-      "readme_hash": "559bb544a75b0f74a3419e1d19aaac23dd40eab76075c426a7107eb88841bb7a",
+      "readme_hash": "82c52704be575636a95b4a42a7705caeb82a4104527ee66cb2803ac58c84247a",
       "summary_model": null,
       "summary_updated_at": null,
       "content_url": "data/projects/1075372545.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -3216,11 +3221,11 @@
         "wsl-support"
       ],
       "license": "MIT",
-      "stars": 164049,
-      "forks": 10623,
-      "open_issues": 847,
+      "stars": 164109,
+      "forks": 10630,
+      "open_issues": 832,
       "created_at": "2025-08-04T14:16:16Z",
-      "pushed_at": "2026-12-25T16:17:44Z",
+      "pushed_at": "2026-12-26T05:19:32Z",
       "content_type": "Framework / SDK",
       "ecosystem_layer": "Agents",
       "project_subtype": "General Agent",
@@ -3277,12 +3282,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 312,
-        "day_7": 1667,
-        "day_30": 6895,
-        "percent_7": 1.03,
+        "day_1": 325,
+        "day_7": 1684,
+        "day_30": 6955,
+        "percent_7": 1.04,
         "sparkline": [
-          157420,
           157657,
           157790,
           157975,
@@ -3311,13 +3315,14 @@
           163232,
           163504,
           163784,
-          164049
+          164049,
+          164109
         ]
       },
       "recommendation_reasons": [
         "支持本地或自托管运行",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 1,667 Stars",
+        "过去 7 天新增 1,684 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -3330,13 +3335,13 @@
       "readme_excerpt": "AI coding tools like Claude Code, Codex, and Gemini CLI each have their own configuration format. Switching API providers means hand-editing JSON, TOML, YAML, or .env files, and MCP, Skills, and prompts have to be maintained separately in every tool.\n\n**CC Switch** brings all of this into a single desktop app: pick a preset, enter your key, and switch in one click. Switching replaces only the connection details — endpoint, key, and model — so plugins, hooks, MCP, and comments you added yourself stay as they are.",
       "readme_language": "en",
       "readme_url": "https://github.com/farion1231/cc-switch#readme",
-      "readme_hash": "a0755063de0c1de49091e8b19cbb295abf235bf6985b4ffa24f957ff95e196a7",
+      "readme_hash": "84899e4c3d56355cc7e7b85cf91e30273a68ef317be7d6e1ab8ddd70acb22ebe",
       "summary_model": null,
       "summary_updated_at": null,
       "content_url": "data/projects/1031912724.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -3355,9 +3360,9 @@
         "skills"
       ],
       "license": "MIT",
-      "stars": 126755,
-      "forks": 13183,
-      "open_issues": 143,
+      "stars": 126781,
+      "forks": 13186,
+      "open_issues": 144,
       "created_at": "2026-02-15T20:20:26Z",
       "pushed_at": "2026-12-23T22:32:00Z",
       "content_type": "Skill Pack",
@@ -3418,12 +3423,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 178,
-        "day_7": 1122,
-        "day_30": 6344,
+        "day_1": 165,
+        "day_7": 1119,
+        "day_30": 6370,
         "percent_7": 0.89,
         "sparkline": [
-          120596,
           120776,
           120958,
           121305,
@@ -3452,12 +3456,13 @@
           126281,
           126482,
           126616,
-          126755
+          126755,
+          126781
         ]
       },
       "recommendation_reasons": [
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 1,122 Stars",
+        "过去 7 天新增 1,119 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -3477,7 +3482,7 @@
       "content_url": "data/projects/1158722119.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -3510,11 +3515,11 @@
         "vibe-coding"
       ],
       "license": "Apache-2.0",
-      "stars": 113535,
-      "forks": 12694,
-      "open_issues": 1438,
+      "stars": 113561,
+      "forks": 12698,
+      "open_issues": 1433,
       "created_at": "2026-04-28T04:25:20Z",
-      "pushed_at": "2026-12-25T18:04:27Z",
+      "pushed_at": "2026-12-26T05:45:02Z",
       "content_type": "Skill Pack",
       "ecosystem_layer": "Skills & Plugins",
       "project_subtype": "Agent Skill",
@@ -3572,12 +3577,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 155,
-        "day_7": 815,
-        "day_30": 4055,
+        "day_1": 127,
+        "day_7": 817,
+        "day_30": 4081,
         "percent_7": 0.72,
         "sparkline": [
-          109668,
           109841,
           109998,
           110188,
@@ -3606,13 +3610,14 @@
           113129,
           113257,
           113434,
-          113535
+          113535,
+          113561
         ]
       },
       "recommendation_reasons": [
         "支持本地或自托管运行",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 815 Stars",
+        "过去 7 天新增 817 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -3631,7 +3636,7 @@
       "content_url": "data/projects/1223170290.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -3664,9 +3669,9 @@
         "vector-search"
       ],
       "license": "MIT",
-      "stars": 85232,
-      "forks": 10004,
-      "open_issues": 698,
+      "stars": 85261,
+      "forks": 10010,
+      "open_issues": 699,
       "created_at": "2025-06-02T21:24:20Z",
       "pushed_at": "2026-12-25T11:20:59Z",
       "content_type": "MCP Server",
@@ -3729,12 +3734,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 128,
-        "day_7": 554,
-        "day_30": 2813,
-        "percent_7": 0.65,
+        "day_1": 125,
+        "day_7": 562,
+        "day_30": 2842,
+        "percent_7": 0.66,
         "sparkline": [
-          82499,
           82559,
           82586,
           82658,
@@ -3763,13 +3767,14 @@
           84973,
           85067,
           85136,
-          85232
+          85232,
+          85261
         ]
       },
       "recommendation_reasons": [
         "提供 MCP Server，可直接接入 Agent",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 554 Stars",
+        "过去 7 天新增 562 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -3789,7 +3794,7 @@
       "content_url": "data/projects/995029641.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -3806,9 +3811,9 @@
         "memory"
       ],
       "license": "MIT",
-      "stars": 76421,
-      "forks": 9308,
-      "open_issues": 278,
+      "stars": 76463,
+      "forks": 9312,
+      "open_issues": 281,
       "created_at": "2025-10-30T11:49:48Z",
       "pushed_at": "2026-12-24T17:09:17Z",
       "content_type": "MCP Server",
@@ -3877,12 +3882,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 233,
-        "day_7": 1608,
-        "day_30": 13031,
-        "percent_7": 2.15,
+        "day_1": 219,
+        "day_7": 1598,
+        "day_30": 13073,
+        "percent_7": 2.13,
         "sparkline": [
-          63687,
           63830,
           63996,
           64138,
@@ -3911,7 +3915,8 @@
           75880,
           76066,
           76244,
-          76421
+          76421,
+          76463
         ]
       },
       "recommendation_reasons": [
@@ -3937,7 +3942,7 @@
       "content_url": "data/projects/1086419061.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -3956,10 +3961,10 @@
       ],
       "license": "MIT",
       "stars": 62259,
-      "forks": 9654,
-      "open_issues": 1799,
+      "forks": 9657,
+      "open_issues": 1820,
       "created_at": "2023-10-27T03:26:59Z",
-      "pushed_at": "2026-12-25T01:01:43Z",
+      "pushed_at": "2026-12-26T02:06:45Z",
       "content_type": "MCP Server",
       "ecosystem_layer": "Infrastructure",
       "project_subtype": "Safety & Sandbox",
@@ -4023,12 +4028,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 50,
-        "day_7": 234,
+        "day_1": 34,
+        "day_7": 229,
         "day_30": 998,
-        "percent_7": 0.38,
+        "percent_7": 0.37,
         "sparkline": [
-          61305,
           61329,
           61339,
           61365,
@@ -4057,13 +4061,14 @@
           62147,
           62188,
           62225,
+          62259,
           62259
         ]
       },
       "recommendation_reasons": [
         "提供 MCP Server，可直接接入 Agent",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 234 Stars",
+        "过去 7 天新增 229 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -4083,7 +4088,7 @@
       "content_url": "data/projects/710601088.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -4116,11 +4121,11 @@
         "skills"
       ],
       "license": "MIT",
-      "stars": 48605,
-      "forks": 10021,
-      "open_issues": 812,
+      "stars": 48607,
+      "forks": 10022,
+      "open_issues": 819,
       "created_at": "2023-02-12T01:06:52Z",
-      "pushed_at": "2026-12-25T22:51:50Z",
+      "pushed_at": "2026-12-26T05:36:52Z",
       "content_type": "MCP Server",
       "ecosystem_layer": "MCP & Connectors",
       "project_subtype": "MCP Server",
@@ -4183,12 +4188,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 44,
-        "day_7": 249,
-        "day_30": 1084,
-        "percent_7": 0.51,
+        "day_1": 37,
+        "day_7": 241,
+        "day_30": 1086,
+        "percent_7": 0.5,
         "sparkline": [
-          47561,
           47588,
           47618,
           47645,
@@ -4217,14 +4221,15 @@
           48482,
           48539,
           48570,
-          48605
+          48605,
+          48607
         ]
       },
       "recommendation_reasons": [
         "提供 MCP Server，可直接接入 Agent",
         "支持本地或自托管运行",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 249 Stars"
+        "过去 7 天新增 241 Stars"
       ],
       "classification_evidence": [
         "生态层: MCP & Connectors",
@@ -4243,7 +4248,165 @@
       "content_url": "data/projects/600596928.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
+      "summary_status": "pending"
+    },
+    {
+      "id": 522158088,
+      "full_name": "zhayujie/CowAgent",
+      "url": "https://github.com/zhayujie/CowAgent",
+      "homepage": "https://cowagent.ai",
+      "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "chatgpt-on-wechat",
+        "claude",
+        "claude-code",
+        "codex",
+        "cowagent",
+        "deepseek",
+        "harness",
+        "llm",
+        "mcp",
+        "multi-agent",
+        "openai",
+        "openclaw",
+        "personal-agent",
+        "skills"
+      ],
+      "license": "MIT",
+      "stars": 48514,
+      "forks": 10505,
+      "open_issues": 86,
+      "created_at": "2022-08-07T08:33:41Z",
+      "pushed_at": "2026-12-26T03:36:34Z",
+      "content_type": "MCP Server",
+      "ecosystem_layer": "Skills & Plugins",
+      "project_subtype": "Agent Skill",
+      "use_cases": [
+        "Agent Development",
+        "Knowledge Management",
+        "Automation"
+      ],
+      "functional_capabilities": [
+        "Browser & Computer Use",
+        "Search & Research",
+        "Memory & Knowledge",
+        "Automation & Orchestration"
+      ],
+      "summary_zh": null,
+      "summary_source": "github_description",
+      "features": {
+        "web_ui": false,
+        "api": true,
+        "sdk": false,
+        "cli": true,
+        "docker": true,
+        "self_host": false,
+        "gpu_required": false
+      },
+      "preview": null,
+      "primary_capability": "Agent Core",
+      "capabilities": [
+        "Agent Core",
+        "Skills & Prompts",
+        "MCP & Connectors",
+        "Memory & Knowledge"
+      ],
+      "research_use_cases": [
+        "知识与笔记整理"
+      ],
+      "integration_methods": [
+        "MCP",
+        "CLI",
+        "API",
+        "Docker"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Docker"
+      ],
+      "local_first": false,
+      "external_service_required": false,
+      "setup_level": "medium",
+      "quality_score": 77,
+      "fit_score": 85,
+      "recommendation_score": 80,
+      "score_breakdown": {
+        "growth": 30,
+        "heat": 94,
+        "activity": 100,
+        "community": 99,
+        "completeness": 100,
+        "penalty": 0
+      },
+      "growth": {
+        "day_1": 21,
+        "day_7": 109,
+        "day_30": 440,
+        "percent_7": 0.23,
+        "sparkline": [
+          48116,
+          48122,
+          48135,
+          48142,
+          48152,
+          48171,
+          48191,
+          48225,
+          48241,
+          48258,
+          48268,
+          48281,
+          48291,
+          48302,
+          48312,
+          48317,
+          48331,
+          48341,
+          48350,
+          48369,
+          48394,
+          48406,
+          48420,
+          48432,
+          48444,
+          48465,
+          48477,
+          48493,
+          48511,
+          48514
+        ]
+      },
+      "recommendation_reasons": [
+        "提供 MCP Server，可直接接入 Agent",
+        "适合知识与笔记整理",
+        "文档中提供 Windows 支持信号",
+        "过去 7 天新增 109 Stars"
+      ],
+      "classification_evidence": [
+        "生态层: Skills & Plugins",
+        "项目类型: Agent Skill",
+        "命中 ai agent",
+        "命中 multi-agent",
+        "命中 ai agent",
+        "Topics: ai, ai-agent, ai-agents, chatgpt-on-wechat"
+      ],
+      "readme_excerpt": "**CowAgent** is your own open-source AI agent. It runs on your computer, phone and server, plans and completes tasks proactively with tools, skills and MCP, and builds up memory and knowledge through long-term memory, a knowledge base and self-evolution. Your data is stored locally and synced across devices. It's also an open, extensible Agent Harness.\n\nCowAgent is multi-model, multi-channel and multi-agent, lightweight and built to extend. Plug in any major LLM provider, keep it online 24/7, and reach it from the web, desktop and mobile apps, and all major IM platforms.",
+      "readme_language": "en",
+      "readme_url": "https://github.com/zhayujie/CowAgent#readme",
+      "readme_hash": "5e3d4dab18050a8a2a7934ed642f48f11495beab8cb6f951720dc18d86511237",
+      "summary_model": null,
+      "summary_updated_at": null,
+      "content_url": "data/projects/522158088.json",
+      "guide_source": "metadata_fallback",
+      "guide_status": "partial",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -4265,9 +4428,9 @@
         "rust"
       ],
       "license": "Apache-2.0",
-      "stars": 44296,
-      "forks": 3579,
-      "open_issues": 459,
+      "stars": 44515,
+      "forks": 3602,
+      "open_issues": 463,
       "created_at": "2026-04-13T10:31:41Z",
       "pushed_at": "2026-12-23T18:29:48Z",
       "content_type": "MCP Server",
@@ -4321,7 +4484,7 @@
       "fit_score": 74,
       "recommendation_score": 80,
       "score_breakdown": {
-        "growth": 61,
+        "growth": 63,
         "heat": 91,
         "activity": 96,
         "community": 91,
@@ -4329,12 +4492,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 1178,
-        "day_7": 2449,
-        "day_30": 6925,
-        "percent_7": 5.85,
+        "day_1": 1186,
+        "day_7": 2621,
+        "day_30": 7144,
+        "percent_7": 6.26,
         "sparkline": [
-          37481,
           37767,
           37928,
           38116,
@@ -4363,12 +4525,13 @@
           42600,
           42976,
           43329,
-          44296
+          44296,
+          44515
         ]
       },
       "recommendation_reasons": [
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 2,449 Stars",
+        "过去 7 天新增 2,621 Stars",
         "最近仍在活跃更新",
         "配置成本中等"
       ],
@@ -4389,7 +4552,7 @@
       "content_url": "data/projects/1209343409.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -4415,11 +4578,11 @@
         "openai"
       ],
       "license": "NOASSERTION",
-      "stars": 276215,
-      "forks": 63396,
-      "open_issues": 59019,
+      "stars": 276287,
+      "forks": 63418,
+      "open_issues": 59100,
       "created_at": "2025-07-22T22:22:28Z",
-      "pushed_at": "2026-12-25T22:49:40Z",
+      "pushed_at": "2026-12-26T05:47:59Z",
       "content_type": "MCP Server",
       "ecosystem_layer": "Agents",
       "project_subtype": "General Agent",
@@ -4481,12 +4644,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 328,
-        "day_7": 1978,
-        "day_30": 10124,
-        "percent_7": 0.72,
+        "day_1": 319,
+        "day_7": 1957,
+        "day_30": 10196,
+        "percent_7": 0.71,
         "sparkline": [
-          266365,
           266613,
           266733,
           266989,
@@ -4515,13 +4677,14 @@
           275492,
           275736,
           275968,
-          276215
+          276215,
+          276287
         ]
       },
       "recommendation_reasons": [
         "提供 MCP Server，可直接接入 Agent",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 1,978 Stars",
+        "过去 7 天新增 1,957 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -4540,7 +4703,7 @@
       "content_url": "data/projects/1024554267.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -4558,11 +4721,11 @@
         "codex"
       ],
       "license": "MIT",
-      "stars": 145804,
-      "forks": 21526,
-      "open_issues": 78,
+      "stars": 145829,
+      "forks": 21529,
+      "open_issues": 84,
       "created_at": "2026-03-11T21:22:45Z",
-      "pushed_at": "2026-12-25T21:28:03Z",
+      "pushed_at": "2026-12-26T05:49:16Z",
       "content_type": "Skill Pack",
       "ecosystem_layer": "Skills & Plugins",
       "project_subtype": "Agent Skill",
@@ -4620,10 +4783,10 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 2685,
-        "day_7": 2685,
-        "day_30": 3154,
-        "percent_7": 1.88,
+        "day_1": 2710,
+        "day_7": 2710,
+        "day_30": 3179,
+        "percent_7": 1.89,
         "sparkline": [
           142270,
           142367,
@@ -4636,13 +4799,14 @@
           143015,
           143061,
           143119,
-          145804
+          145804,
+          145829
         ]
       },
       "recommendation_reasons": [
         "支持本地或自托管运行",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 2,685 Stars",
+        "过去 7 天新增 2,710 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -4662,7 +4826,7 @@
       "content_url": "data/projects/1179264259.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -4686,11 +4850,11 @@
         "web-design"
       ],
       "license": "MIT",
-      "stars": 133575,
-      "forks": 9081,
+      "stars": 133653,
+      "forks": 9086,
       "open_issues": 60,
       "created_at": "2026-02-19T21:44:05Z",
-      "pushed_at": "2026-12-25T07:06:10Z",
+      "pushed_at": "2026-12-26T05:38:49Z",
       "content_type": "Skill Pack",
       "ecosystem_layer": "Skills & Plugins",
       "project_subtype": "Agent Skill",
@@ -4744,12 +4908,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 442,
-        "day_7": 2586,
-        "day_30": 12054,
-        "percent_7": 1.97,
+        "day_1": 391,
+        "day_7": 2575,
+        "day_30": 12132,
+        "percent_7": 1.96,
         "sparkline": [
-          121945,
           122300,
           122584,
           122997,
@@ -4778,13 +4941,14 @@
           132445,
           132900,
           133262,
-          133575
+          133575,
+          133653
         ]
       },
       "recommendation_reasons": [
         "支持本地或自托管运行",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 2,586 Stars",
+        "过去 7 天新增 2,575 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -4797,13 +4961,13 @@
       "readme_excerpt": "**Taste Skill 2.6** helps your coding agent design and build websites, portfolios and dashboards. Give it a brief and your assets. It picks a layout, writes the copy and checks the result in a browser.\n\nSerpApi · SerpApi is the world's leading provider of search data, pioneering APIs that turn search engine results into structured, developer-ready information. interfaces.dev · A design engineering magazine by Jakub Krehel React Bits · animated React components for creative interfaces IMG.LY · CreativeEditor SDK Sent.dm · messaging APIs for SMS, WhatsApp, and RCS",
       "readme_language": "en",
       "readme_url": "https://github.com/Leonxlnx/taste-skill#readme",
-      "readme_hash": "121b8c138384dff21d6cfb5879d0f3a7f8f4ddd92f716ef53dc1e8bf6a296fd1",
+      "readme_hash": "124367fdd1b12c7842750ff7d542698aff8432afdb2e6b3d74afa0978c4bc8ff",
       "summary_model": null,
       "summary_updated_at": null,
       "content_url": "data/projects/1162099055.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -4821,11 +4985,11 @@
         "slop"
       ],
       "license": "Apache-2.0",
-      "stars": 130904,
-      "forks": 8002,
-      "open_issues": 67,
+      "stars": 130978,
+      "forks": 8008,
+      "open_issues": 69,
       "created_at": "2025-11-16T01:52:04Z",
-      "pushed_at": "2026-12-25T17:47:36Z",
+      "pushed_at": "2026-12-26T04:07:47Z",
       "content_type": "Skill Pack",
       "ecosystem_layer": "Skills & Plugins",
       "project_subtype": "Agent Skill",
@@ -4877,12 +5041,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 469,
-        "day_7": 2777,
-        "day_30": 14067,
-        "percent_7": 2.17,
+        "day_1": 394,
+        "day_7": 2768,
+        "day_30": 14141,
+        "percent_7": 2.16,
         "sparkline": [
-          117475,
           118005,
           118444,
           118923,
@@ -4911,12 +5074,13 @@
           129728,
           130166,
           130584,
-          130904
+          130904,
+          130978
         ]
       },
       "recommendation_reasons": [
         "支持本地或自托管运行",
-        "过去 7 天新增 2,777 Stars",
+        "过去 7 天新增 2,768 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -4936,7 +5100,7 @@
       "content_url": "data/projects/1097346685.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -4969,11 +5133,11 @@
         "supermemory"
       ],
       "license": "Apache-2.0",
-      "stars": 124143,
-      "forks": 10962,
-      "open_issues": 124,
+      "stars": 124168,
+      "forks": 10966,
+      "open_issues": 134,
       "created_at": "2025-08-31T20:50:03Z",
-      "pushed_at": "2026-12-25T22:33:14Z",
+      "pushed_at": "2026-12-26T05:44:59Z",
       "content_type": "Skill Pack",
       "ecosystem_layer": "Infrastructure",
       "project_subtype": "Memory & Knowledge",
@@ -5032,12 +5196,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 128,
-        "day_7": 800,
-        "day_30": 4402,
-        "percent_7": 0.65,
+        "day_1": 122,
+        "day_7": 794,
+        "day_30": 4427,
+        "percent_7": 0.64,
         "sparkline": [
-          119961,
           120187,
           120382,
           120634,
@@ -5066,11 +5229,12 @@
           123861,
           123965,
           124046,
-          124143
+          124143,
+          124168
         ]
       },
       "recommendation_reasons": [
-        "过去 7 天新增 800 Stars",
+        "过去 7 天新增 794 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -5091,7 +5255,7 @@
       "summary_status": "ready",
       "guide_source": "manual",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z"
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z"
     },
     {
       "id": 1157102282,
@@ -5123,11 +5287,11 @@
         "token-saver"
       ],
       "license": "MIT",
-      "stars": 96424,
-      "forks": 15441,
-      "open_issues": 800,
+      "stars": 96500,
+      "forks": 15449,
+      "open_issues": 728,
       "created_at": "2026-02-13T12:38:31Z",
-      "pushed_at": "2026-12-25T22:51:15Z",
+      "pushed_at": "2026-12-26T05:44:07Z",
       "content_type": "可运行工具",
       "ecosystem_layer": "Agents",
       "project_subtype": "General Agent",
@@ -5181,12 +5345,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 378,
-        "day_7": 1565,
+        "day_1": 346,
+        "day_7": 1605,
         "day_30": null,
-        "percent_7": 1.65,
+        "percent_7": 1.69,
         "sparkline": [
-          90547,
           90757,
           90911,
           91152,
@@ -5215,12 +5378,13 @@
           95701,
           95917,
           96154,
-          96424
+          96424,
+          96500
         ]
       },
       "recommendation_reasons": [
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 1,565 Stars",
+        "过去 7 天新增 1,605 Stars",
         "最近仍在活跃更新",
         "配置成本中等"
       ],
@@ -5233,13 +5397,13 @@
       "readme_excerpt": "**~11.8B\\* free tokens a month. 541 providers, 78 with free access. 311 distinct free models.**\n\nOmniRoute puts the free tiers of dozens of AI providers behind a single /v1 API, along with your paid keys and any custom OpenAI-compatible or Anthropic endpoint. It picks a route for each request and moves to the next provider when one hits its limit. It tracks every quota, so you know what is left, and prompt compression makes each quota last longer. All of it is free and open source.",
       "readme_language": "en",
       "readme_url": "https://github.com/cheaper-inference/OmniRoute#readme",
-      "readme_hash": "f9b6d94a391b42feed9221f16236b094742f8953ea18b1d7599552b46b892956",
+      "readme_hash": "2aa25a0d7705ec4070bed73956232c0c124c0140a33606464abff295e617cb8a",
       "summary_model": null,
       "summary_updated_at": null,
       "content_url": "data/projects/1157102282.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -5265,7 +5429,7 @@
         "situation"
       ],
       "license": "AGPL-3.0",
-      "stars": 96198,
+      "stars": 96208,
       "forks": 14736,
       "open_issues": 400,
       "created_at": "2026-01-08T17:26:06Z",
@@ -5317,7 +5481,7 @@
       "fit_score": 73,
       "recommendation_score": 79,
       "score_breakdown": {
-        "growth": 42,
+        "growth": 41,
         "heat": 99,
         "activity": 100,
         "community": 100,
@@ -5325,12 +5489,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 65,
-        "day_7": 618,
-        "day_30": 5020,
-        "percent_7": 0.65,
+        "day_1": 57,
+        "day_7": 584,
+        "day_30": 5030,
+        "percent_7": 0.61,
         "sparkline": [
-          91221,
           91262,
           91277,
           91319,
@@ -5359,14 +5522,15 @@
           96039,
           96089,
           96151,
-          96198
+          96198,
+          96208
         ]
       },
       "recommendation_reasons": [
         "提供 MCP Server，可直接接入 Agent",
         "支持本地或自托管运行",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 618 Stars"
+        "过去 7 天新增 584 Stars"
       ],
       "classification_evidence": [
         "生态层: MCP & Connectors",
@@ -5385,7 +5549,7 @@
       "content_url": "data/projects/1130564872.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -5409,8 +5573,8 @@
         "semantic-kernel"
       ],
       "license": "MIT",
-      "stars": 84099,
-      "forks": 27546,
+      "stars": 84125,
+      "forks": 27555,
       "open_issues": 10,
       "created_at": "2024-11-28T10:42:52Z",
       "pushed_at": "2026-12-19T16:54:45Z",
@@ -5472,12 +5636,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 71,
-        "day_7": 598,
-        "day_30": 3130,
-        "percent_7": 0.72,
+        "day_1": 78,
+        "day_7": 609,
+        "day_30": 3156,
+        "percent_7": 0.73,
         "sparkline": [
-          81045,
           81113,
           81158,
           81244,
@@ -5506,13 +5669,14 @@
           83920,
           83988,
           84047,
-          84099
+          84099,
+          84125
         ]
       },
       "recommendation_reasons": [
         "适合研究数据与复现",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 598 Stars",
+        "过去 7 天新增 609 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -5532,7 +5696,7 @@
       "content_url": "data/projects/895508656.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "unavailable"
     },
     {
@@ -5565,9 +5729,9 @@
         "typescript"
       ],
       "license": "Apache-2.0",
-      "stars": 82594,
+      "stars": 82599,
       "forks": 6566,
-      "open_issues": 436,
+      "open_issues": 435,
       "created_at": "2026-01-07T19:58:51Z",
       "pushed_at": "2026-12-25T05:28:00Z",
       "content_type": "MCP Server",
@@ -5626,18 +5790,17 @@
       "score_breakdown": {
         "growth": 37,
         "heat": 96,
-        "activity": 100,
+        "activity": 98,
         "community": 95,
         "completeness": 100,
         "penalty": 0
       },
       "growth": {
-        "day_1": 57,
-        "day_7": 317,
-        "day_30": 1735,
-        "percent_7": 0.39,
+        "day_1": 47,
+        "day_7": 308,
+        "day_30": 1740,
+        "percent_7": 0.37,
         "sparkline": [
-          80943,
           81000,
           81062,
           81140,
@@ -5666,14 +5829,15 @@
           82472,
           82514,
           82552,
-          82594
+          82594,
+          82599
         ]
       },
       "recommendation_reasons": [
         "提供 MCP Server，可直接接入 Agent",
         "支持本地或自托管运行",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 317 Stars"
+        "过去 7 天新增 308 Stars"
       ],
       "classification_evidence": [
         "生态层: MCP & Connectors",
@@ -5692,7 +5856,7 @@
       "content_url": "data/projects/1129940957.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -5725,11 +5889,11 @@
         "workflow-automation"
       ],
       "license": "MIT",
-      "stars": 51001,
-      "forks": 8851,
-      "open_issues": 625,
+      "stars": 51006,
+      "forks": 8853,
+      "open_issues": 624,
       "created_at": "2026-02-01T07:16:15Z",
-      "pushed_at": "2026-12-25T20:38:53Z",
+      "pushed_at": "2026-12-26T05:50:27Z",
       "content_type": "MCP Server",
       "ecosystem_layer": "MCP & Connectors",
       "project_subtype": "MCP Server",
@@ -5788,12 +5952,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 31,
-        "day_7": 143,
-        "day_30": 678,
-        "percent_7": 0.28,
+        "day_1": 27,
+        "day_7": 145,
+        "day_30": 683,
+        "percent_7": 0.29,
         "sparkline": [
-          50365,
           50400,
           50415,
           50440,
@@ -5822,14 +5985,15 @@
           50933,
           50950,
           50979,
-          51001
+          51001,
+          51006
         ]
       },
       "recommendation_reasons": [
         "提供 MCP Server，可直接接入 Agent",
         "支持本地或自托管运行",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 143 Stars"
+        "过去 7 天新增 145 Stars"
       ],
       "classification_evidence": [
         "生态层: MCP & Connectors",
@@ -5848,324 +6012,7 @@
       "content_url": "data/projects/1147094660.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
-      "summary_status": "pending"
-    },
-    {
-      "id": 522158088,
-      "full_name": "zhayujie/CowAgent",
-      "url": "https://github.com/zhayujie/CowAgent",
-      "homepage": "https://cowagent.ai",
-      "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
-      "language": "Python",
-      "topics": [
-        "ai",
-        "ai-agent",
-        "ai-agents",
-        "chatgpt-on-wechat",
-        "claude",
-        "claude-code",
-        "codex",
-        "cowagent",
-        "deepseek",
-        "harness",
-        "llm",
-        "mcp",
-        "multi-agent",
-        "openai",
-        "openclaw",
-        "personal-agent",
-        "skills"
-      ],
-      "license": "MIT",
-      "stars": 48511,
-      "forks": 10504,
-      "open_issues": 109,
-      "created_at": "2022-08-07T08:33:41Z",
-      "pushed_at": "2026-12-25T02:47:33Z",
-      "content_type": "MCP Server",
-      "ecosystem_layer": "Agents",
-      "project_subtype": "Multi-Agent System",
-      "use_cases": [
-        "Knowledge Management",
-        "Automation"
-      ],
-      "functional_capabilities": [
-        "Browser & Computer Use",
-        "Search & Research",
-        "Memory & Knowledge",
-        "Automation & Orchestration"
-      ],
-      "summary_zh": null,
-      "summary_source": "github_description",
-      "features": {
-        "web_ui": false,
-        "api": true,
-        "sdk": false,
-        "cli": true,
-        "docker": true,
-        "self_host": false,
-        "gpu_required": false
-      },
-      "preview": null,
-      "primary_capability": "Agent Core",
-      "capabilities": [
-        "Agent Core",
-        "MCP & Connectors",
-        "Memory & Knowledge"
-      ],
-      "research_use_cases": [
-        "知识与笔记整理"
-      ],
-      "integration_methods": [
-        "MCP",
-        "CLI",
-        "API",
-        "Docker"
-      ],
-      "platforms": [
-        "Windows",
-        "macOS",
-        "Linux",
-        "Docker"
-      ],
-      "local_first": false,
-      "external_service_required": false,
-      "setup_level": "medium",
-      "quality_score": 77,
-      "fit_score": 82,
-      "recommendation_score": 79,
-      "score_breakdown": {
-        "growth": 30,
-        "heat": 94,
-        "activity": 100,
-        "community": 99,
-        "completeness": 100,
-        "penalty": 0
-      },
-      "growth": {
-        "day_1": 22,
-        "day_7": 105,
-        "day_30": 437,
-        "percent_7": 0.22,
-        "sparkline": [
-          48091,
-          48116,
-          48122,
-          48135,
-          48142,
-          48152,
-          48171,
-          48191,
-          48225,
-          48241,
-          48258,
-          48268,
-          48281,
-          48291,
-          48302,
-          48312,
-          48317,
-          48331,
-          48341,
-          48350,
-          48369,
-          48394,
-          48406,
-          48420,
-          48432,
-          48444,
-          48465,
-          48477,
-          48493,
-          48511
-        ]
-      },
-      "recommendation_reasons": [
-        "提供 MCP Server，可直接接入 Agent",
-        "适合知识与笔记整理",
-        "文档中提供 Windows 支持信号",
-        "过去 7 天新增 105 Stars"
-      ],
-      "classification_evidence": [
-        "生态层: Agents",
-        "项目类型: Multi-Agent System",
-        "命中 ai agent",
-        "命中 multi-agent",
-        "命中 ai agent",
-        "Topics: ai, ai-agent, ai-agents, chatgpt-on-wechat"
-      ],
-      "readme_excerpt": "**CowAgent** is your own open-source AI agent. It runs on your computer, phone and server, plans and completes tasks proactively with tools, skills and MCP, and builds up memory and knowledge through long-term memory, a knowledge base and self-evolution. Your data is stored locally and synced across devices. It's also an open, extensible Agent Harness.\n\nCowAgent is multi-model, multi-channel and multi-agent, lightweight and built to extend. Plug in any major LLM provider, keep it online 24/7, and reach it from the web, desktop and mobile apps, and all major IM platforms.",
-      "readme_language": "en",
-      "readme_url": "https://github.com/zhayujie/CowAgent#readme",
-      "readme_hash": "6aaa3352f53eccf65b99d5f7b273d6bcc7a564bcd79a27969f15f5958b839024",
-      "summary_model": null,
-      "summary_updated_at": null,
-      "content_url": "data/projects/522158088.json",
-      "guide_source": "metadata_fallback",
-      "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
-      "summary_status": "pending"
-    },
-    {
-      "id": 913030762,
-      "full_name": "vxcontrol/pentagi",
-      "url": "https://github.com/vxcontrol/pentagi",
-      "homepage": "https://pentagi.com",
-      "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
-      "language": "Go",
-      "topics": [
-        "ai-agents",
-        "ai-security-tool",
-        "anthropic",
-        "autonomous-agents",
-        "golang",
-        "gpt",
-        "graphql",
-        "multi-agent-system",
-        "offensive-security",
-        "open-source",
-        "openai",
-        "penetration-testing",
-        "penetration-testing-tools",
-        "react",
-        "security-automation",
-        "security-testing",
-        "security-tools",
-        "self-hosted"
-      ],
-      "license": "MIT",
-      "stars": 36928,
-      "forks": 6132,
-      "open_issues": 100,
-      "created_at": "2025-01-06T22:22:48Z",
-      "pushed_at": "2026-12-08T04:02:16Z",
-      "content_type": "MCP Server",
-      "ecosystem_layer": "Infrastructure",
-      "project_subtype": "Safety & Sandbox",
-      "use_cases": [
-        "Agent Development",
-        "Research & Literature",
-        "Knowledge Management",
-        "Automation"
-      ],
-      "functional_capabilities": [
-        "Browser & Computer Use",
-        "Search & Research",
-        "Memory & Knowledge",
-        "Automation & Orchestration",
-        "Evaluation, Observability & Safety"
-      ],
-      "summary_zh": null,
-      "summary_source": "github_description",
-      "features": {
-        "web_ui": true,
-        "api": true,
-        "sdk": false,
-        "cli": false,
-        "docker": true,
-        "self_host": true,
-        "gpu_required": false
-      },
-      "preview": null,
-      "primary_capability": "Agent Core",
-      "capabilities": [
-        "Agent Core",
-        "MCP & Connectors",
-        "Memory & Knowledge",
-        "Evaluation & Safety"
-      ],
-      "research_use_cases": [
-        "知识与笔记整理"
-      ],
-      "integration_methods": [
-        "MCP",
-        "API",
-        "Docker"
-      ],
-      "platforms": [
-        "Windows",
-        "macOS",
-        "Linux",
-        "Web",
-        "Docker"
-      ],
-      "local_first": true,
-      "external_service_required": false,
-      "setup_level": "medium",
-      "quality_score": 72,
-      "fit_score": 91,
-      "recommendation_score": 79,
-      "score_breakdown": {
-        "growth": 40,
-        "heat": 91,
-        "activity": 64,
-        "community": 95,
-        "completeness": 100,
-        "penalty": 0
-      },
-      "growth": {
-        "day_1": 86,
-        "day_7": 410,
-        "day_30": 1897,
-        "percent_7": 1.12,
-        "sparkline": [
-          35110,
-          35172,
-          35208,
-          35266,
-          35296,
-          35344,
-          35442,
-          35568,
-          35696,
-          35734,
-          35785,
-          35818,
-          35917,
-          35948,
-          36010,
-          36060,
-          36096,
-          36148,
-          36200,
-          36255,
-          36342,
-          36435,
-          36518,
-          36564,
-          36607,
-          36644,
-          36750,
-          36802,
-          36865,
-          36928
-        ]
-      },
-      "recommendation_reasons": [
-        "提供 MCP Server，可直接接入 Agent",
-        "适合知识与笔记整理",
-        "支持本地或自托管运行",
-        "文档中提供 Windows 支持信号"
-      ],
-      "classification_evidence": [
-        "生态层: Infrastructure",
-        "项目类型: Safety & Sandbox",
-        "命中 ai agent",
-        "命中 autonomous agent",
-        "命中 ai agent",
-        "Topics: ai-agents, ai-security-tool, anthropic, autonomous-agents"
-      ],
-      "readme_excerpt": "Penetration testing Artificial General Intelligence\n\n> **Join the Community!** Connect with security researchers, AI enthusiasts, and fellow ethical hackers. Get support, share insights, and stay updated with the latest PentAGI developments.",
-      "readme_language": "en",
-      "readme_url": "https://github.com/vxcontrol/pentagi#readme",
-      "readme_hash": "bad0d34b8ad32f3a28c2e2531ccf7ab19dcdb0f42c0c01a11f98d9e9275cf970",
-      "summary_model": null,
-      "summary_updated_at": null,
-      "content_url": "data/projects/913030762.json",
-      "guide_source": "metadata_fallback",
-      "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -6186,9 +6033,9 @@
         "productivity"
       ],
       "license": "MIT",
-      "stars": 328885,
-      "forks": 47933,
-      "open_issues": 264,
+      "stars": 329089,
+      "forks": 47965,
+      "open_issues": 268,
       "created_at": "2026-01-18T00:51:51Z",
       "pushed_at": "2026-12-23T12:51:01Z",
       "content_type": "Framework / SDK",
@@ -6238,7 +6085,7 @@
       "fit_score": 63,
       "recommendation_score": 78,
       "score_breakdown": {
-        "growth": 55,
+        "growth": 56,
         "heat": 100,
         "activity": 96,
         "community": 100,
@@ -6246,12 +6093,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 1193,
-        "day_7": 4190,
-        "day_30": 18210,
-        "percent_7": 1.29,
+        "day_1": 1011,
+        "day_7": 4323,
+        "day_30": 18414,
+        "percent_7": 1.33,
         "sparkline": [
-          311247,
           311775,
           312381,
           312914,
@@ -6280,12 +6126,13 @@
           326836,
           327466,
           328078,
-          328885
+          328885,
+          329089
         ]
       },
       "recommendation_reasons": [
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 4,190 Stars",
+        "过去 7 天新增 4,323 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -6304,7 +6151,7 @@
       "content_url": "data/projects/1136590548.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -6327,11 +6174,11 @@
         "slides"
       ],
       "license": "MIT",
-      "stars": 86887,
-      "forks": 6670,
-      "open_issues": 2,
+      "stars": 86923,
+      "forks": 6674,
+      "open_issues": 7,
       "created_at": "2025-12-10T06:54:33Z",
-      "pushed_at": "2026-12-25T16:21:04Z",
+      "pushed_at": "2026-12-26T04:50:04Z",
       "content_type": "可运行工具",
       "ecosystem_layer": "Agents",
       "project_subtype": "General Agent",
@@ -6387,17 +6234,16 @@
         "growth": 49,
         "heat": 97,
         "activity": 100,
-        "community": 95,
+        "community": 96,
         "completeness": 100,
         "penalty": 0
       },
       "growth": {
-        "day_1": 194,
-        "day_7": 1383,
-        "day_30": 6706,
-        "percent_7": 1.62,
+        "day_1": 187,
+        "day_7": 1390,
+        "day_30": 6742,
+        "percent_7": 1.63,
         "sparkline": [
-          80493,
           80773,
           80961,
           81183,
@@ -6426,13 +6272,14 @@
           86287,
           86524,
           86736,
-          86887
+          86887,
+          86923
         ]
       },
       "recommendation_reasons": [
         "适合论文检索与阅读",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 1,383 Stars",
+        "过去 7 天新增 1,390 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -6452,7 +6299,7 @@
       "content_url": "data/projects/1113573066.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -6480,11 +6327,11 @@
         "us-stock"
       ],
       "license": "MIT",
-      "stars": 78750,
-      "forks": 60401,
-      "open_issues": 56,
+      "stars": 78756,
+      "forks": 60403,
+      "open_issues": 55,
       "created_at": "2026-01-10T06:43:20Z",
-      "pushed_at": "2026-12-25T16:28:41Z",
+      "pushed_at": "2026-12-26T04:29:27Z",
       "content_type": "MCP Server",
       "ecosystem_layer": "Agents",
       "project_subtype": "General Agent",
@@ -6542,12 +6389,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 59,
-        "day_7": 1197,
-        "day_30": 4200,
-        "percent_7": 1.54,
+        "day_1": 47,
+        "day_7": 1190,
+        "day_30": 4206,
+        "percent_7": 1.53,
         "sparkline": [
-          74795,
           75005,
           75156,
           75337,
@@ -6576,14 +6422,15 @@
           78543,
           78639,
           78709,
-          78750
+          78750,
+          78756
         ]
       },
       "recommendation_reasons": [
         "提供 MCP Server，可直接接入 Agent",
         "适合论文检索与阅读",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 1,197 Stars"
+        "过去 7 天新增 1,190 Stars"
       ],
       "classification_evidence": [
         "生态层: Agents",
@@ -6598,12 +6445,12 @@
       "readme_url": "https://github.com/ZhuLinsen/daily_stock_analysis#readme",
       "readme_hash": "c4246d31d28c4dd34a9b5040281627a202045ae2715e7d8965e78d9f794ed996",
       "summary_model": null,
-      "summary_updated_at": "2026-12-25T22:51:01.653451Z",
+      "summary_updated_at": "2026-12-26T05:49:33.978531Z",
       "content_url": "data/projects/1131513930.json",
       "summary_status": "ready",
       "guide_source": "readme_zh",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z"
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z"
     },
     {
       "id": 1128123594,
@@ -6627,11 +6474,11 @@
         "vector-database"
       ],
       "license": "AGPL-3.0",
-      "stars": 44100,
-      "forks": 3769,
-      "open_issues": 2004,
+      "stars": 44105,
+      "forks": 3771,
+      "open_issues": 2006,
       "created_at": "2026-01-05T07:11:17Z",
-      "pushed_at": "2026-12-25T17:09:49Z",
+      "pushed_at": "2026-12-26T03:30:32Z",
       "content_type": "Framework / SDK",
       "ecosystem_layer": "Skills & Plugins",
       "project_subtype": "Plugin",
@@ -6691,11 +6538,10 @@
       },
       "growth": {
         "day_1": 42,
-        "day_7": 257,
-        "day_30": 1329,
+        "day_7": 260,
+        "day_30": 1334,
         "percent_7": 0.59,
         "sparkline": [
-          42874,
           42937,
           42973,
           43011,
@@ -6724,14 +6570,15 @@
           43971,
           44026,
           44063,
-          44100
+          44100,
+          44105
         ]
       },
       "recommendation_reasons": [
         "适合知识与笔记整理",
         "支持本地或自托管运行",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 257 Stars"
+        "过去 7 天新增 260 Stars"
       ],
       "classification_evidence": [
         "生态层: Skills & Plugins",
@@ -6750,7 +6597,7 @@
       "content_url": "data/projects/1128123594.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -6778,11 +6625,11 @@
         "typescript"
       ],
       "license": "MIT",
-      "stars": 41990,
-      "forks": 5059,
-      "open_issues": 2359,
+      "stars": 41999,
+      "forks": 5060,
+      "open_issues": 2393,
       "created_at": "2025-12-31T14:01:28Z",
-      "pushed_at": "2026-12-25T22:04:34Z",
+      "pushed_at": "2026-12-26T00:24:05Z",
       "content_type": "MCP Server",
       "ecosystem_layer": "Agents",
       "project_subtype": "Coding Agent",
@@ -6846,12 +6693,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 82,
-        "day_7": 574,
-        "day_30": 2108,
-        "percent_7": 1.39,
+        "day_1": 60,
+        "day_7": 570,
+        "day_30": 2117,
+        "percent_7": 1.38,
         "sparkline": [
-          39961,
           40034,
           40081,
           40150,
@@ -6880,14 +6726,15 @@
           41809,
           41872,
           41939,
-          41990
+          41990,
+          41999
         ]
       },
       "recommendation_reasons": [
         "提供 MCP Server，可直接接入 Agent",
         "适合论文检索与阅读",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 574 Stars"
+        "过去 7 天新增 570 Stars"
       ],
       "classification_evidence": [
         "生态层: Agents",
@@ -6906,7 +6753,7 @@
       "content_url": "data/projects/1125856365.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -6935,9 +6782,9 @@
         "webui"
       ],
       "license": "Apache-2.0",
-      "stars": 38748,
-      "forks": 3388,
-      "open_issues": 1321,
+      "stars": 38751,
+      "forks": 3387,
+      "open_issues": 1322,
       "created_at": "2026-02-24T03:42:56Z",
       "pushed_at": "2026-12-25T08:35:23Z",
       "content_type": "Framework / SDK",
@@ -7000,12 +6847,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 32,
-        "day_7": 227,
-        "day_30": 549,
-        "percent_7": 0.59,
+        "day_1": 29,
+        "day_7": 221,
+        "day_30": 552,
+        "percent_7": 0.57,
         "sparkline": [
-          38230,
           38263,
           38280,
           38314,
@@ -7034,14 +6880,15 @@
           38666,
           38695,
           38722,
-          38748
+          38748,
+          38751
         ]
       },
       "recommendation_reasons": [
         "适合知识与笔记整理",
         "支持本地或自托管运行",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 227 Stars"
+        "过去 7 天新增 221 Stars"
       ],
       "classification_evidence": [
         "生态层: Agents",
@@ -7059,7 +6906,7 @@
       "content_url": "data/projects/1165324947.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -7084,9 +6931,9 @@
         "skills"
       ],
       "license": "MIT",
-      "stars": 38578,
-      "forks": 4593,
-      "open_issues": 58,
+      "stars": 38584,
+      "forks": 4592,
+      "open_issues": 57,
       "created_at": "2025-10-28T08:55:32Z",
       "pushed_at": "2026-12-21T15:06:08Z",
       "content_type": "MCP Server",
@@ -7148,12 +6995,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 45,
-        "day_7": 362,
-        "day_30": 1029,
-        "percent_7": 0.95,
+        "day_1": 41,
+        "day_7": 359,
+        "day_30": 1035,
+        "percent_7": 0.94,
         "sparkline": [
-          37571,
           37595,
           37604,
           37638,
@@ -7182,12 +7028,13 @@
           38491,
           38518,
           38543,
-          38578
+          38578,
+          38584
         ]
       },
       "recommendation_reasons": [
         "提供 MCP Server，可直接接入 Agent",
-        "过去 7 天新增 362 Stars",
+        "过去 7 天新增 359 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -7207,7 +7054,168 @@
       "content_url": "data/projects/1084853233.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
+      "summary_status": "pending"
+    },
+    {
+      "id": 913030762,
+      "full_name": "vxcontrol/pentagi",
+      "url": "https://github.com/vxcontrol/pentagi",
+      "homepage": "https://pentagi.com",
+      "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
+      "language": "Go",
+      "topics": [
+        "ai-agents",
+        "ai-security-tool",
+        "anthropic",
+        "autonomous-agents",
+        "golang",
+        "gpt",
+        "graphql",
+        "multi-agent-system",
+        "offensive-security",
+        "open-source",
+        "openai",
+        "penetration-testing",
+        "penetration-testing-tools",
+        "react",
+        "security-automation",
+        "security-testing",
+        "security-tools",
+        "self-hosted"
+      ],
+      "license": "MIT",
+      "stars": 36933,
+      "forks": 6135,
+      "open_issues": 100,
+      "created_at": "2025-01-06T22:22:48Z",
+      "pushed_at": "2026-12-08T04:02:16Z",
+      "content_type": "MCP Server",
+      "ecosystem_layer": "Infrastructure",
+      "project_subtype": "Safety & Sandbox",
+      "use_cases": [
+        "Agent Development",
+        "Research & Literature",
+        "Knowledge Management",
+        "Automation"
+      ],
+      "functional_capabilities": [
+        "Browser & Computer Use",
+        "Search & Research",
+        "Memory & Knowledge",
+        "Automation & Orchestration",
+        "Evaluation, Observability & Safety"
+      ],
+      "summary_zh": null,
+      "summary_source": "github_description",
+      "features": {
+        "web_ui": true,
+        "api": true,
+        "sdk": false,
+        "cli": false,
+        "docker": true,
+        "self_host": true,
+        "gpu_required": false
+      },
+      "preview": null,
+      "primary_capability": "Agent Core",
+      "capabilities": [
+        "Agent Core",
+        "MCP & Connectors",
+        "Memory & Knowledge",
+        "Evaluation & Safety"
+      ],
+      "research_use_cases": [
+        "知识与笔记整理"
+      ],
+      "integration_methods": [
+        "MCP",
+        "API",
+        "Docker"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Web",
+        "Docker"
+      ],
+      "local_first": true,
+      "external_service_required": false,
+      "setup_level": "medium",
+      "quality_score": 71,
+      "fit_score": 91,
+      "recommendation_score": 78,
+      "score_breakdown": {
+        "growth": 40,
+        "heat": 91,
+        "activity": 62,
+        "community": 95,
+        "completeness": 100,
+        "penalty": 0
+      },
+      "growth": {
+        "day_1": 68,
+        "day_7": 405,
+        "day_30": 1902,
+        "percent_7": 1.11,
+        "sparkline": [
+          35172,
+          35208,
+          35266,
+          35296,
+          35344,
+          35442,
+          35568,
+          35696,
+          35734,
+          35785,
+          35818,
+          35917,
+          35948,
+          36010,
+          36060,
+          36096,
+          36148,
+          36200,
+          36255,
+          36342,
+          36435,
+          36518,
+          36564,
+          36607,
+          36644,
+          36750,
+          36802,
+          36865,
+          36928,
+          36933
+        ]
+      },
+      "recommendation_reasons": [
+        "提供 MCP Server，可直接接入 Agent",
+        "适合知识与笔记整理",
+        "支持本地或自托管运行",
+        "文档中提供 Windows 支持信号"
+      ],
+      "classification_evidence": [
+        "生态层: Infrastructure",
+        "项目类型: Safety & Sandbox",
+        "命中 ai agent",
+        "命中 autonomous agent",
+        "命中 ai agent",
+        "Topics: ai-agents, ai-security-tool, anthropic, autonomous-agents"
+      ],
+      "readme_excerpt": "Penetration testing Artificial General Intelligence\n\n> **Join the Community!** Connect with security researchers, AI enthusiasts, and fellow ethical hackers. Get support, share insights, and stay updated with the latest PentAGI developments.",
+      "readme_language": "en",
+      "readme_url": "https://github.com/vxcontrol/pentagi#readme",
+      "readme_hash": "bad0d34b8ad32f3a28c2e2531ccf7ab19dcdb0f42c0c01a11f98d9e9275cf970",
+      "summary_model": null,
+      "summary_updated_at": null,
+      "content_url": "data/projects/913030762.json",
+      "guide_source": "metadata_fallback",
+      "guide_status": "partial",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -7224,7 +7232,7 @@
         "rag"
       ],
       "license": "Apache-2.0",
-      "stars": 33925,
+      "stars": 33931,
       "forks": 3518,
       "open_issues": 620,
       "created_at": "2024-08-08T22:08:30Z",
@@ -7291,12 +7299,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 49,
-        "day_7": 257,
-        "day_30": 836,
-        "percent_7": 0.76,
+        "day_1": 46,
+        "day_7": 260,
+        "day_30": 842,
+        "percent_7": 0.77,
         "sparkline": [
-          33117,
           33144,
           33174,
           33182,
@@ -7325,7 +7332,8 @@
           33797,
           33862,
           33885,
-          33925
+          33925,
+          33931
         ]
       },
       "recommendation_reasons": [
@@ -7351,7 +7359,7 @@
       "content_url": "data/projects/840056306.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -7381,9 +7389,9 @@
         "youtube-transcript"
       ],
       "license": "MIT",
-      "stars": 123635,
-      "forks": 11260,
-      "open_issues": 265,
+      "stars": 123694,
+      "forks": 11268,
+      "open_issues": 266,
       "created_at": "2026-02-24T02:10:24Z",
       "pushed_at": "2026-12-24T13:38:02Z",
       "content_type": "Skill Pack",
@@ -7436,12 +7444,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 277,
-        "day_7": 1696,
-        "day_30": 8937,
-        "percent_7": 1.39,
+        "day_1": 269,
+        "day_7": 1702,
+        "day_30": 8996,
+        "percent_7": 1.4,
         "sparkline": [
-          115031,
           115331,
           115628,
           115869,
@@ -7470,11 +7477,12 @@
           122975,
           123206,
           123425,
-          123635
+          123635,
+          123694
         ]
       },
       "recommendation_reasons": [
-        "过去 7 天新增 1,696 Stars",
+        "过去 7 天新增 1,702 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -7493,7 +7501,7 @@
       "content_url": "data/projects/1165277268.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -7523,8 +7531,8 @@
         "scientific-visualization"
       ],
       "license": "MIT",
-      "stars": 61730,
-      "forks": 5375,
+      "stars": 61753,
+      "forks": 5376,
       "open_issues": 137,
       "created_at": "2025-10-19T20:54:15Z",
       "pushed_at": "2026-12-21T09:16:34Z",
@@ -7591,12 +7599,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 107,
-        "day_7": 800,
-        "day_30": 3268,
-        "percent_7": 1.31,
+        "day_1": 103,
+        "day_7": 803,
+        "day_30": 3291,
+        "percent_7": 1.32,
         "sparkline": [
-          58575,
           58692,
           58806,
           58935,
@@ -7625,12 +7632,13 @@
           61386,
           61518,
           61650,
-          61730
+          61730,
+          61753
         ]
       },
       "recommendation_reasons": [
         "适合论文检索与阅读",
-        "过去 7 天新增 800 Stars",
+        "过去 7 天新增 803 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -7650,7 +7658,7 @@
       "content_url": "data/projects/1079456184.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -7681,11 +7689,11 @@
         "windows-sandbox"
       ],
       "license": "MIT",
-      "stars": 37099,
+      "stars": 37109,
       "forks": 2823,
-      "open_issues": 1042,
+      "open_issues": 1039,
       "created_at": "2025-01-31T15:02:49Z",
-      "pushed_at": "2026-12-25T22:45:17Z",
+      "pushed_at": "2026-12-26T05:32:33Z",
       "content_type": "Framework / SDK",
       "ecosystem_layer": "Agents",
       "project_subtype": "Coding Agent",
@@ -7749,12 +7757,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 113,
-        "day_7": 764,
-        "day_30": 4177,
-        "percent_7": 2.1,
+        "day_1": 91,
+        "day_7": 752,
+        "day_30": 4187,
+        "percent_7": 2.07,
         "sparkline": [
-          32998,
           33142,
           33206,
           33262,
@@ -7783,12 +7790,13 @@
           36812,
           36924,
           37018,
-          37099
+          37099,
+          37109
         ]
       },
       "recommendation_reasons": [
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 764 Stars",
+        "过去 7 天新增 752 Stars",
         "最近仍在活跃更新",
         "配置成本中等"
       ],
@@ -7809,7 +7817,7 @@
       "content_url": "data/projects/925270205.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -7841,9 +7849,9 @@
         "vector-database"
       ],
       "license": "Apache-2.0",
-      "stars": 34177,
+      "stars": 34182,
       "forks": 3650,
-      "open_issues": 621,
+      "open_issues": 622,
       "created_at": "2023-08-16T16:16:33Z",
       "pushed_at": "2026-12-24T19:41:17Z",
       "content_type": "MCP Server",
@@ -7911,12 +7919,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 20,
-        "day_7": 102,
-        "day_30": 568,
-        "percent_7": 0.3,
+        "day_1": 17,
+        "day_7": 105,
+        "day_30": 573,
+        "percent_7": 0.31,
         "sparkline": [
-          33653,
           33673,
           33691,
           33718,
@@ -7945,14 +7952,15 @@
           34134,
           34153,
           34165,
-          34177
+          34177,
+          34182
         ]
       },
       "recommendation_reasons": [
         "提供 MCP Server，可直接接入 Agent",
         "适合论文检索与阅读",
         "支持本地或自托管运行",
-        "过去 7 天新增 102 Stars"
+        "过去 7 天新增 105 Stars"
       ],
       "classification_evidence": [
         "生态层: Skills & Plugins",
@@ -7971,7 +7979,7 @@
       "content_url": "data/projects/679343504.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -8000,8 +8008,8 @@
         "web-automation"
       ],
       "license": "Apache-2.0",
-      "stars": 33812,
-      "forks": 3295,
+      "stars": 33819,
+      "forks": 3296,
       "open_issues": 172,
       "created_at": "2026-03-14T22:10:23Z",
       "pushed_at": "2026-12-23T12:17:29Z",
@@ -8067,12 +8075,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 36,
-        "day_7": 201,
-        "day_30": 2531,
-        "percent_7": 0.6,
+        "day_1": 33,
+        "day_7": 204,
+        "day_30": 2538,
+        "percent_7": 0.61,
         "sparkline": [
-          31309,
           31342,
           31357,
           31390,
@@ -8101,13 +8108,14 @@
           33727,
           33751,
           33786,
-          33812
+          33812,
+          33819
         ]
       },
       "recommendation_reasons": [
         "提供 MCP Server，可直接接入 Agent",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 201 Stars",
+        "过去 7 天新增 204 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -8127,7 +8135,7 @@
       "content_url": "data/projects/1181982220.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -8160,8 +8168,8 @@
         "typescript"
       ],
       "license": "MIT",
-      "stars": 84215,
-      "forks": 15225,
+      "stars": 84241,
+      "forks": 15233,
       "open_issues": 93,
       "created_at": "2026-03-18T18:38:02Z",
       "pushed_at": "2026-12-25T20:40:03Z",
@@ -8219,12 +8227,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 166,
-        "day_7": 618,
-        "day_30": 4092,
-        "percent_7": 0.74,
+        "day_1": 175,
+        "day_7": 627,
+        "day_30": 4118,
+        "percent_7": 0.75,
         "sparkline": [
-          80570,
           80855,
           80993,
           81152,
@@ -8253,12 +8260,13 @@
           83910,
           83998,
           84066,
-          84215
+          84215,
+          84241
         ]
       },
       "recommendation_reasons": [
         "提供 MCP Server，可直接接入 Agent",
-        "过去 7 天新增 618 Stars",
+        "过去 7 天新增 627 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -8278,7 +8286,7 @@
       "content_url": "data/projects/1185590488.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -8313,9 +8321,9 @@
       "license": "MIT",
       "stars": 50380,
       "forks": 4192,
-      "open_issues": 510,
+      "open_issues": 516,
       "created_at": "2026-02-24T22:01:00Z",
-      "pushed_at": "2026-12-25T16:43:42Z",
+      "pushed_at": "2026-12-26T05:43:31Z",
       "content_type": "MCP Server",
       "ecosystem_layer": "MCP & Connectors",
       "project_subtype": "MCP Server",
@@ -8381,12 +8389,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 36,
-        "day_7": 230,
+        "day_1": 28,
+        "day_7": 219,
         "day_30": 1215,
-        "percent_7": 0.46,
+        "percent_7": 0.44,
         "sparkline": [
-          49213,
           49257,
           49286,
           49333,
@@ -8415,6 +8422,7 @@
           50278,
           50311,
           50352,
+          50380,
           50380
         ]
       },
@@ -8422,7 +8430,7 @@
         "提供 MCP Server，可直接接入 Agent",
         "适合论文检索与阅读",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 230 Stars"
+        "过去 7 天新增 219 Stars"
       ],
       "classification_evidence": [
         "生态层: MCP & Connectors",
@@ -8441,7 +8449,7 @@
       "content_url": "data/projects/1166102148.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -8464,11 +8472,11 @@
         "workspace"
       ],
       "license": "AGPL-3.0",
-      "stars": 47839,
+      "stars": 47840,
       "forks": 3182,
-      "open_issues": 8,
+      "open_issues": 6,
       "created_at": "2020-08-30T09:21:35Z",
-      "pushed_at": "2026-12-25T16:19:58Z",
+      "pushed_at": "2026-12-26T04:31:21Z",
       "content_type": "可运行工具",
       "ecosystem_layer": "Agents",
       "project_subtype": "General Agent",
@@ -8528,12 +8536,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 17,
-        "day_7": 91,
-        "day_30": 451,
-        "percent_7": 0.19,
+        "day_1": 15,
+        "day_7": 96,
+        "day_30": 452,
+        "percent_7": 0.2,
         "sparkline": [
-          47431,
           47437,
           47446,
           47453,
@@ -8562,13 +8569,14 @@
           47799,
           47807,
           47825,
-          47839
+          47839,
+          47840
         ]
       },
       "recommendation_reasons": [
         "适合知识与笔记整理",
         "支持本地或自托管运行",
-        "过去 7 天新增 91 Stars",
+        "过去 7 天新增 96 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -8587,7 +8595,7 @@
       "content_url": "data/projects/291438522.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -8607,8 +8615,8 @@
         "seo"
       ],
       "license": "MIT",
-      "stars": 36883,
-      "forks": 4832,
+      "stars": 36908,
+      "forks": 4838,
       "open_issues": 63,
       "created_at": "2026-02-07T08:17:38Z",
       "pushed_at": "2026-12-24T14:41:30Z",
@@ -8669,10 +8677,10 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 133,
-        "day_7": 649,
+        "day_1": 131,
+        "day_7": 668,
         "day_30": null,
-        "percent_7": 1.79,
+        "percent_7": 1.84,
         "sparkline": [
           35709,
           35788,
@@ -8686,13 +8694,14 @@
           36607,
           36701,
           36777,
-          36883
+          36883,
+          36908
         ]
       },
       "recommendation_reasons": [
         "适合文献与引用管理",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 649 Stars",
+        "过去 7 天新增 668 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -8712,7 +8721,7 @@
       "content_url": "data/projects/1152014594.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -8736,9 +8745,9 @@
         "programming"
       ],
       "license": "NOASSERTION",
-      "stars": 32527,
-      "forks": 2246,
-      "open_issues": 185,
+      "stars": 32533,
+      "forks": 2247,
+      "open_issues": 186,
       "created_at": "2025-03-23T22:35:24Z",
       "pushed_at": "2026-12-23T10:13:25Z",
       "content_type": "MCP Server",
@@ -8791,7 +8800,7 @@
       "fit_score": 79,
       "recommendation_score": 76,
       "score_breakdown": {
-        "growth": 34,
+        "growth": 33,
         "heat": 88,
         "activity": 96,
         "community": 87,
@@ -8799,12 +8808,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 31,
-        "day_7": 172,
-        "day_30": 825,
-        "percent_7": 0.53,
+        "day_1": 27,
+        "day_7": 168,
+        "day_30": 831,
+        "percent_7": 0.52,
         "sparkline": [
-          31733,
           31756,
           31781,
           31820,
@@ -8833,14 +8841,15 @@
           32458,
           32477,
           32506,
-          32527
+          32527,
+          32533
         ]
       },
       "recommendation_reasons": [
         "提供 MCP Server，可直接接入 Agent",
         "适合学术写作",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 172 Stars"
+        "过去 7 天新增 168 Stars"
       ],
       "classification_evidence": [
         "生态层: MCP & Connectors",
@@ -8859,7 +8868,7 @@
       "content_url": "data/projects/953683578.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -8891,8 +8900,8 @@
         "video-production"
       ],
       "license": "AGPL-3.0",
-      "stars": 91055,
-      "forks": 12472,
+      "stars": 91100,
+      "forks": 12476,
       "open_issues": 420,
       "created_at": "2026-03-29T15:23:22Z",
       "pushed_at": "2026-12-24T17:43:12Z",
@@ -8951,10 +8960,10 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 247,
-        "day_7": 1557,
-        "day_30": 8678,
-        "percent_7": 1.74,
+        "day_1": 233,
+        "day_7": 1550,
+        "day_30": 8723,
+        "percent_7": 1.73,
         "sparkline": [
           82085,
           82377,
@@ -8967,13 +8976,14 @@
           90448,
           90665,
           90867,
-          91055
+          91055,
+          91100
         ]
       },
       "recommendation_reasons": [
         "支持本地或自托管运行",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 1,557 Stars",
+        "过去 7 天新增 1,550 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -8993,159 +9003,8 @@
       "content_url": "data/projects/1195360525.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
-    },
-    {
-      "id": 1053118194,
-      "full_name": "bojieli/ai-agent-book",
-      "url": "https://github.com/bojieli/ai-agent-book",
-      "homepage": null,
-      "description": "《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码",
-      "language": "Python",
-      "topics": [
-        "agent",
-        "agent-memory",
-        "ai-agent",
-        "book",
-        "coding-agent",
-        "context-engineering",
-        "large-language-models",
-        "llm",
-        "mcp",
-        "multi-agent",
-        "multimodal",
-        "rag",
-        "reinforcement-learning"
-      ],
-      "license": "Apache-2.0",
-      "stars": 62227,
-      "forks": 7371,
-      "open_issues": 32,
-      "created_at": "2025-09-09T02:41:44Z",
-      "pushed_at": "2026-12-16T04:07:42Z",
-      "content_type": "Skill Pack",
-      "ecosystem_layer": "Skills & Plugins",
-      "project_subtype": "Agent Skill",
-      "use_cases": [
-        "Agent Development",
-        "Coding",
-        "Research & Literature",
-        "Knowledge Management",
-        "Learning"
-      ],
-      "functional_capabilities": [
-        "Coding & Developer Tools",
-        "Browser & Computer Use",
-        "Search & Research",
-        "Memory & Knowledge",
-        "Evaluation, Observability & Safety"
-      ],
-      "summary_zh": "> 📥 **下载 PDF / EPUB**（推荐）— 推荐使用 PDF / EPUB 离线阅读，排版最佳；也可在线阅读（支持多语言切换、章节折叠、高亮与笔记，每次推送自动更新）。 **Agent = LLM + 上下文 + 工具**——本书围绕这个核心公式，用 10 章把 AI Agent 从原理讲到工程实战。全书正。",
-      "summary_source": "readme_zh",
-      "features": {
-        "web_ui": false,
-        "api": true,
-        "sdk": false,
-        "cli": true,
-        "docker": false,
-        "self_host": false,
-        "gpu_required": false
-      },
-      "preview": null,
-      "primary_capability": "Agent Core",
-      "capabilities": [
-        "Agent Core",
-        "Skills & Prompts",
-        "MCP & Connectors",
-        "Browser & Computer Use",
-        "Memory & Knowledge"
-      ],
-      "research_use_cases": [
-        "学术写作"
-      ],
-      "integration_methods": [
-        "CLI",
-        "API"
-      ],
-      "platforms": [
-        "macOS"
-      ],
-      "local_first": false,
-      "external_service_required": false,
-      "setup_level": "easy",
-      "quality_score": 75,
-      "fit_score": 75,
-      "recommendation_score": 75,
-      "score_breakdown": {
-        "growth": 41,
-        "heat": 95,
-        "activity": 81,
-        "community": 96,
-        "completeness": 80,
-        "penalty": 0
-      },
-      "growth": {
-        "day_1": 154,
-        "day_7": 479,
-        "day_30": 2290,
-        "percent_7": 0.78,
-        "sparkline": [
-          60019,
-          60114,
-          60170,
-          60236,
-          60343,
-          60441,
-          60557,
-          60660,
-          60797,
-          60854,
-          60921,
-          60956,
-          61079,
-          61151,
-          61256,
-          61324,
-          61359,
-          61451,
-          61507,
-          61526,
-          61619,
-          61689,
-          61748,
-          61783,
-          61830,
-          61881,
-          61958,
-          62020,
-          62085,
-          62227
-        ]
-      },
-      "recommendation_reasons": [
-        "适合学术写作",
-        "过去 7 天新增 479 Stars"
-      ],
-      "classification_evidence": [
-        "生态层: Skills & Plugins",
-        "项目类型: Agent Skill",
-        "命中 ai agent",
-        "命中 coding agent",
-        "命中 ai agent",
-        "Topics: agent, agent-memory, ai-agent, book"
-      ],
-      "readme_excerpt": "> 📥 **下载 PDF / EPUB**（推荐）— 推荐使用 PDF / EPUB 离线阅读，排版最佳；也可在线阅读（支持多语言切换、章节折叠、高亮与笔记，每次推送自动更新）。\n\n**Agent = LLM + 上下文 + 工具**——本书围绕这个核心公式，用 10 章把 AI Agent 从原理讲到工程实战。全书正文、配图、**111 个配套实验**全部开源，欢迎亲手把实验跑一遍。",
-      "readme_language": "zh",
-      "readme_url": "https://github.com/bojieli/ai-agent-book#readme",
-      "readme_hash": "2ee77b15994a073ad3ed42b8dfb2518def30637f5d31a88ad25d278c6d416cb0",
-      "summary_model": null,
-      "summary_updated_at": "2026-12-25T22:51:01.653451Z",
-      "content_url": "data/projects/1053118194.json",
-      "summary_status": "ready",
-      "guide_source": "readme_zh",
-      "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z"
     },
     {
       "id": 1132001614,
@@ -9156,11 +9015,11 @@
       "language": "Rust",
       "topics": [],
       "license": "Apache-2.0",
-      "stars": 56835,
-      "forks": 3921,
-      "open_issues": 523,
+      "stars": 56845,
+      "forks": 3924,
+      "open_issues": 528,
       "created_at": "2026-01-11T05:38:15Z",
-      "pushed_at": "2026-12-25T21:24:04Z",
+      "pushed_at": "2026-12-26T05:20:26Z",
       "content_type": "MCP Server",
       "ecosystem_layer": "MCP & Connectors",
       "project_subtype": "MCP Server",
@@ -9218,12 +9077,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 63,
-        "day_7": 338,
-        "day_30": 2871,
-        "percent_7": 0.6,
+        "day_1": 60,
+        "day_7": 336,
+        "day_30": 2881,
+        "percent_7": 0.59,
         "sparkline": [
-          54135,
           54312,
           54450,
           54625,
@@ -9252,13 +9110,14 @@
           56702,
           56749,
           56785,
-          56835
+          56835,
+          56845
         ]
       },
       "recommendation_reasons": [
         "提供 MCP Server，可直接接入 Agent",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 338 Stars",
+        "过去 7 天新增 336 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -9277,7 +9136,7 @@
       "content_url": "data/projects/1132001614.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -9310,8 +9169,8 @@
         "xpath"
       ],
       "license": "BSD-3-Clause",
-      "stars": 110562,
-      "forks": 11675,
+      "stars": 110587,
+      "forks": 11677,
       "open_issues": 16,
       "created_at": "2024-10-13T20:29:53Z",
       "pushed_at": "2026-12-25T19:24:28Z",
@@ -9368,12 +9227,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 104,
-        "day_7": 706,
-        "day_30": 4793,
+        "day_1": 107,
+        "day_7": 703,
+        "day_30": 4818,
         "percent_7": 0.64,
         "sparkline": [
-          105981,
           106356,
           106778,
           107046,
@@ -9402,12 +9260,13 @@
           110270,
           110384,
           110480,
-          110562
+          110562,
+          110587
         ]
       },
       "recommendation_reasons": [
         "提供 MCP Server，可直接接入 Agent",
-        "过去 7 天新增 706 Stars",
+        "过去 7 天新增 703 Stars",
         "最近仍在活跃更新",
         "配置成本中等"
       ],
@@ -9428,7 +9287,7 @@
       "content_url": "data/projects/872119017.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -9440,8 +9299,8 @@
       "language": "Python",
       "topics": [],
       "license": "Apache-2.0",
-      "stars": 75860,
-      "forks": 6837,
+      "stars": 75883,
+      "forks": 6839,
       "open_issues": 445,
       "created_at": "2026-03-08T13:52:57Z",
       "pushed_at": "2026-11-20T10:05:15Z",
@@ -9500,7 +9359,7 @@
       "fit_score": 88,
       "recommendation_score": 74,
       "score_breakdown": {
-        "growth": 49,
+        "growth": 48,
         "heat": 96,
         "activity": 26,
         "community": 96,
@@ -9508,12 +9367,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 150,
-        "day_7": 1268,
-        "day_30": 10249,
-        "percent_7": 1.7,
+        "day_1": 134,
+        "day_7": 1236,
+        "day_30": 10272,
+        "percent_7": 1.66,
         "sparkline": [
-          66276,
           66922,
           67438,
           68093,
@@ -9542,14 +9400,15 @@
           75353,
           75568,
           75749,
-          75860
+          75860,
+          75883
         ]
       },
       "recommendation_reasons": [
         "适合论文检索与阅读",
         "支持本地或自托管运行",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 1,268 Stars"
+        "过去 7 天新增 1,236 Stars"
       ],
       "classification_evidence": [
         "生态层: Agents",
@@ -9566,7 +9425,7 @@
       "content_url": "data/projects/1176011916.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -9587,8 +9446,8 @@
         "puppeteer"
       ],
       "license": "BSD-3-Clause",
-      "stars": 64719,
-      "forks": 4587,
+      "stars": 64742,
+      "forks": 4590,
       "open_issues": 0,
       "created_at": "2025-09-11T10:39:55Z",
       "pushed_at": "2026-12-25T12:44:42Z",
@@ -9645,12 +9504,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 230,
-        "day_7": 800,
-        "day_30": 5379,
+        "day_1": 162,
+        "day_7": 801,
+        "day_30": 5402,
         "percent_7": 1.25,
         "sparkline": [
-          59492,
           59610,
           59703,
           59815,
@@ -9679,12 +9537,13 @@
           64087,
           64250,
           64580,
-          64719
+          64719,
+          64742
         ]
       },
       "recommendation_reasons": [
         "提供 MCP Server，可直接接入 Agent",
-        "过去 7 天新增 800 Stars",
+        "过去 7 天新增 801 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -9704,8 +9563,159 @@
       "content_url": "data/projects/1054793726.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
+    },
+    {
+      "id": 1053118194,
+      "full_name": "bojieli/ai-agent-book",
+      "url": "https://github.com/bojieli/ai-agent-book",
+      "homepage": null,
+      "description": "《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码",
+      "language": "Python",
+      "topics": [
+        "agent",
+        "agent-memory",
+        "ai-agent",
+        "book",
+        "coding-agent",
+        "context-engineering",
+        "large-language-models",
+        "llm",
+        "mcp",
+        "multi-agent",
+        "multimodal",
+        "rag",
+        "reinforcement-learning"
+      ],
+      "license": "Apache-2.0",
+      "stars": 62248,
+      "forks": 7373,
+      "open_issues": 32,
+      "created_at": "2025-09-09T02:41:44Z",
+      "pushed_at": "2026-12-16T04:07:42Z",
+      "content_type": "Skill Pack",
+      "ecosystem_layer": "Skills & Plugins",
+      "project_subtype": "Agent Skill",
+      "use_cases": [
+        "Agent Development",
+        "Coding",
+        "Research & Literature",
+        "Knowledge Management",
+        "Learning"
+      ],
+      "functional_capabilities": [
+        "Coding & Developer Tools",
+        "Browser & Computer Use",
+        "Search & Research",
+        "Memory & Knowledge",
+        "Evaluation, Observability & Safety"
+      ],
+      "summary_zh": "> 📥 **下载 PDF / EPUB**（推荐）— 推荐使用 PDF / EPUB 离线阅读，排版最佳；也可在线阅读（支持多语言切换、章节折叠、高亮与笔记，每次推送自动更新）。 **Agent = LLM + 上下文 + 工具**——本书围绕这个核心公式，用 10 章把 AI Agent 从原理讲到工程实战。全书正。",
+      "summary_source": "readme_zh",
+      "features": {
+        "web_ui": false,
+        "api": true,
+        "sdk": false,
+        "cli": true,
+        "docker": false,
+        "self_host": false,
+        "gpu_required": false
+      },
+      "preview": null,
+      "primary_capability": "Agent Core",
+      "capabilities": [
+        "Agent Core",
+        "Skills & Prompts",
+        "MCP & Connectors",
+        "Browser & Computer Use",
+        "Memory & Knowledge"
+      ],
+      "research_use_cases": [
+        "学术写作"
+      ],
+      "integration_methods": [
+        "CLI",
+        "API"
+      ],
+      "platforms": [
+        "macOS"
+      ],
+      "local_first": false,
+      "external_service_required": false,
+      "setup_level": "easy",
+      "quality_score": 74,
+      "fit_score": 75,
+      "recommendation_score": 74,
+      "score_breakdown": {
+        "growth": 41,
+        "heat": 95,
+        "activity": 79,
+        "community": 96,
+        "completeness": 80,
+        "penalty": 0
+      },
+      "growth": {
+        "day_1": 163,
+        "day_7": 487,
+        "day_30": 2311,
+        "percent_7": 0.79,
+        "sparkline": [
+          60114,
+          60170,
+          60236,
+          60343,
+          60441,
+          60557,
+          60660,
+          60797,
+          60854,
+          60921,
+          60956,
+          61079,
+          61151,
+          61256,
+          61324,
+          61359,
+          61451,
+          61507,
+          61526,
+          61619,
+          61689,
+          61748,
+          61783,
+          61830,
+          61881,
+          61958,
+          62020,
+          62085,
+          62227,
+          62248
+        ]
+      },
+      "recommendation_reasons": [
+        "适合学术写作",
+        "过去 7 天新增 487 Stars"
+      ],
+      "classification_evidence": [
+        "生态层: Skills & Plugins",
+        "项目类型: Agent Skill",
+        "命中 ai agent",
+        "命中 coding agent",
+        "命中 ai agent",
+        "Topics: agent, agent-memory, ai-agent, book"
+      ],
+      "readme_excerpt": "> 📥 **下载 PDF / EPUB**（推荐）— 推荐使用 PDF / EPUB 离线阅读，排版最佳；也可在线阅读（支持多语言切换、章节折叠、高亮与笔记，每次推送自动更新）。\n\n**Agent = LLM + 上下文 + 工具**——本书围绕这个核心公式，用 10 章把 AI Agent 从原理讲到工程实战。全书正文、配图、**111 个配套实验**全部开源，欢迎亲手把实验跑一遍。",
+      "readme_language": "zh",
+      "readme_url": "https://github.com/bojieli/ai-agent-book#readme",
+      "readme_hash": "2ee77b15994a073ad3ed42b8dfb2518def30637f5d31a88ad25d278c6d416cb0",
+      "summary_model": null,
+      "summary_updated_at": "2026-12-26T05:49:33.978531Z",
+      "content_url": "data/projects/1053118194.json",
+      "summary_status": "ready",
+      "guide_source": "readme_zh",
+      "guide_status": "partial",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z"
     },
     {
       "id": 1178737655,
@@ -9716,11 +9726,11 @@
       "language": "TypeScript",
       "topics": [],
       "license": "MIT",
-      "stars": 49180,
-      "forks": 7511,
-      "open_issues": 122,
+      "stars": 49215,
+      "forks": 7522,
+      "open_issues": 112,
       "created_at": "2026-03-11T10:13:16Z",
-      "pushed_at": "2026-12-25T22:22:08Z",
+      "pushed_at": "2026-12-26T05:49:15Z",
       "content_type": "Framework / SDK",
       "ecosystem_layer": "Agents",
       "project_subtype": "Multi-Agent System",
@@ -9783,12 +9793,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 156,
-        "day_7": 1294,
-        "day_30": 4747,
-        "percent_7": 2.7,
+        "day_1": 155,
+        "day_7": 1284,
+        "day_30": 4782,
+        "percent_7": 2.68,
         "sparkline": [
-          44578,
           44880,
           44966,
           45104,
@@ -9817,14 +9826,15 @@
           48739,
           48928,
           49060,
-          49180
+          49180,
+          49215
         ]
       },
       "recommendation_reasons": [
         "适合论文检索与阅读",
         "支持本地或自托管运行",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 1,294 Stars"
+        "过去 7 天新增 1,284 Stars"
       ],
       "classification_evidence": [
         "生态层: Agents",
@@ -9836,13 +9846,13 @@
       "readme_excerpt": "Get an immersive, multi-agent learning experience in just one click\n\nTowards Artificial General Intelligence: 12 free lessons by Prof. Zhiyuan Liu, Tsinghua University, in OpenMAIC classrooms. Take the course →",
       "readme_language": "en",
       "readme_url": "https://github.com/THU-MAIC/OpenMAIC#readme",
-      "readme_hash": "5b16185cd6cfba8ffe35cb8f6c33592e383bed9fe85c54b9baf1c73c2ca86990",
+      "readme_hash": "6659d0c2806b862eddba5cd0afb58b4080758eef31d5d1cb8b11cf3516d1cc49",
       "summary_model": null,
       "summary_updated_at": null,
       "content_url": "data/projects/1178737655.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -9865,11 +9875,11 @@
         "typescript"
       ],
       "license": "MIT",
-      "stars": 46964,
-      "forks": 5069,
-      "open_issues": 40,
+      "stars": 46965,
+      "forks": 5070,
+      "open_issues": 21,
       "created_at": "2020-03-25T14:08:22Z",
-      "pushed_at": "2026-12-24T07:25:48Z",
+      "pushed_at": "2026-12-26T05:50:39Z",
       "content_type": "MCP Server",
       "ecosystem_layer": "MCP & Connectors",
       "project_subtype": "MCP Server",
@@ -9917,24 +9927,23 @@
       "local_first": false,
       "external_service_required": false,
       "setup_level": "advanced",
-      "quality_score": 77,
+      "quality_score": 78,
       "fit_score": 67,
       "recommendation_score": 74,
       "score_breakdown": {
         "growth": 36,
         "heat": 92,
-        "activity": 98,
+        "activity": 100,
         "community": 93,
         "completeness": 100,
         "penalty": 0
       },
       "growth": {
-        "day_1": 90,
+        "day_1": 59,
         "day_7": 249,
-        "day_30": 854,
+        "day_30": 855,
         "percent_7": 0.53,
         "sparkline": [
-          46131,
           46161,
           46173,
           46209,
@@ -9963,7 +9972,8 @@
           46811,
           46842,
           46906,
-          46964
+          46964,
+          46965
         ]
       },
       "recommendation_reasons": [
@@ -9989,7 +9999,7 @@
       "content_url": "data/projects/249995750.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -10009,9 +10019,9 @@
         "mcp-server"
       ],
       "license": "Apache-2.0",
-      "stars": 110268,
-      "forks": 15215,
-      "open_issues": 923,
+      "stars": 110271,
+      "forks": 15219,
+      "open_issues": 914,
       "created_at": "2025-04-17T17:04:31Z",
       "pushed_at": "2026-12-24T01:27:37Z",
       "content_type": "MCP Server",
@@ -10062,24 +10072,23 @@
       "local_first": false,
       "external_service_required": false,
       "setup_level": "easy",
-      "quality_score": 80,
+      "quality_score": 79,
       "fit_score": 61,
       "recommendation_score": 73,
       "score_breakdown": {
         "growth": 34,
         "heat": 99,
-        "activity": 98,
+        "activity": 96,
         "community": 100,
         "completeness": 100,
         "penalty": 0
       },
       "growth": {
-        "day_1": 45,
-        "day_7": 210,
-        "day_30": 1162,
+        "day_1": 40,
+        "day_7": 206,
+        "day_30": 1165,
         "percent_7": 0.19,
         "sparkline": [
-          109190,
           109252,
           109307,
           109374,
@@ -10108,12 +10117,13 @@
           110196,
           110206,
           110231,
-          110268
+          110268,
+          110271
         ]
       },
       "recommendation_reasons": [
         "提供 MCP Server，可直接接入 Agent",
-        "过去 7 天新增 210 Stars",
+        "过去 7 天新增 206 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -10133,7 +10143,7 @@
       "content_url": "data/projects/968197216.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -10166,9 +10176,9 @@
         "wechat"
       ],
       "license": "GPL-3.0",
-      "stars": 64791,
-      "forks": 25001,
-      "open_issues": 37,
+      "stars": 64802,
+      "forks": 25003,
+      "open_issues": 41,
       "created_at": "2025-04-28T11:42:16Z",
       "pushed_at": "2026-12-18T14:04:57Z",
       "content_type": "MCP Server",
@@ -10225,12 +10235,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 47,
-        "day_7": 301,
-        "day_30": 916,
-        "percent_7": 0.47,
+        "day_1": 43,
+        "day_7": 313,
+        "day_30": 927,
+        "percent_7": 0.49,
         "sparkline": [
-          63901,
           63914,
           63936,
           63957,
@@ -10259,14 +10268,15 @@
           64659,
           64719,
           64759,
-          64791
+          64791,
+          64802
         ]
       },
       "recommendation_reasons": [
         "提供 MCP Server，可直接接入 Agent",
         "支持本地或自托管运行",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 301 Stars"
+        "过去 7 天新增 313 Stars"
       ],
       "classification_evidence": [
         "生态层: MCP & Connectors",
@@ -10281,12 +10291,12 @@
       "readme_url": "https://github.com/sansan0/TrendRadar#readme",
       "readme_hash": "4b7d728875fbb7d30652a6d4c6fdc64951ced77c64af4c3cb96f949b33e8b91a",
       "summary_model": null,
-      "summary_updated_at": "2026-12-25T22:51:01.653451Z",
+      "summary_updated_at": "2026-12-26T05:49:33.978531Z",
       "content_url": "data/projects/974186260.json",
       "summary_status": "ready",
       "guide_source": "readme_zh",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z"
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z"
     },
     {
       "id": 1137711311,
@@ -10316,11 +10326,11 @@
         "tui"
       ],
       "license": "MIT",
-      "stars": 41318,
-      "forks": 3613,
-      "open_issues": 139,
+      "stars": 41316,
+      "forks": 3612,
+      "open_issues": 118,
       "created_at": "2026-01-19T18:21:01Z",
-      "pushed_at": "2026-12-25T22:37:38Z",
+      "pushed_at": "2026-12-26T05:40:39Z",
       "content_type": "MCP Server",
       "ecosystem_layer": "Infrastructure",
       "project_subtype": "Safety & Sandbox",
@@ -10373,7 +10383,7 @@
       "fit_score": 74,
       "recommendation_score": 73,
       "score_breakdown": {
-        "growth": 24,
+        "growth": 23,
         "heat": 90,
         "activity": 100,
         "community": 91,
@@ -10381,12 +10391,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 3,
-        "day_7": 44,
-        "day_30": 111,
-        "percent_7": 0.11,
+        "day_1": 0,
+        "day_7": 36,
+        "day_30": 109,
+        "percent_7": 0.09,
         "sparkline": [
-          41217,
           41216,
           41219,
           41221,
@@ -10415,13 +10424,14 @@
           41313,
           41314,
           41319,
-          41318
+          41318,
+          41316
         ]
       },
       "recommendation_reasons": [
         "提供 MCP Server，可直接接入 Agent",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 44 Stars",
+        "过去 7 天新增 36 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -10441,7 +10451,7 @@
       "content_url": "data/projects/1137711311.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -10466,9 +10476,9 @@
         "voice-assistant"
       ],
       "license": "Apache-2.0",
-      "stars": 38027,
+      "stars": 38034,
       "forks": 4121,
-      "open_issues": 934,
+      "open_issues": 944,
       "created_at": "2024-01-12T03:41:59Z",
       "pushed_at": "2026-12-25T10:11:02Z",
       "content_type": "MCP Server",
@@ -10532,12 +10542,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 49,
-        "day_7": 292,
-        "day_30": 1316,
-        "percent_7": 0.77,
+        "day_1": 43,
+        "day_7": 293,
+        "day_30": 1323,
+        "percent_7": 0.78,
         "sparkline": [
-          36766,
           36825,
           36852,
           36894,
@@ -10566,13 +10575,14 @@
           37893,
           37939,
           37991,
-          38027
+          38027,
+          38034
         ]
       },
       "recommendation_reasons": [
         "提供 MCP Server，可直接接入 Agent",
         "适合论文检索与阅读",
-        "过去 7 天新增 292 Stars",
+        "过去 7 天新增 293 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -10592,7 +10602,7 @@
       "content_url": "data/projects/742244656.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -10611,11 +10621,11 @@
         "react-flow"
       ],
       "license": "MIT",
-      "stars": 157502,
-      "forks": 10542,
-      "open_issues": 1583,
+      "stars": 157507,
+      "forks": 10545,
+      "open_issues": 1587,
       "created_at": "2023-02-08T22:28:03Z",
-      "pushed_at": "2026-12-25T19:00:38Z",
+      "pushed_at": "2026-12-26T00:22:14Z",
       "content_type": "MCP Server",
       "ecosystem_layer": "Infrastructure",
       "project_subtype": "Evaluation & Observability",
@@ -10670,12 +10680,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 35,
+        "day_1": 33,
         "day_7": 128,
-        "day_30": 560,
+        "day_30": 565,
         "percent_7": 0.08,
         "sparkline": [
-          156972,
           156990,
           156996,
           157016,
@@ -10704,7 +10713,8 @@
           157440,
           157459,
           157474,
-          157502
+          157502,
+          157507
         ]
       },
       "recommendation_reasons": [
@@ -10730,7 +10740,7 @@
       "content_url": "data/projects/599320067.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -10751,8 +10761,8 @@
         "svg"
       ],
       "license": "MIT",
-      "stars": 84040,
-      "forks": 5671,
+      "stars": 84070,
+      "forks": 5673,
       "open_issues": 41,
       "created_at": "2026-04-16T18:01:16Z",
       "pushed_at": "2026-12-22T19:59:33Z",
@@ -10761,12 +10771,10 @@
       "project_subtype": "Agent Skill",
       "use_cases": [
         "Agent Development",
-        "Coding",
         "Knowledge Management",
         "Automation"
       ],
       "functional_capabilities": [
-        "Coding & Developer Tools",
         "Browser & Computer Use",
         "Memory & Knowledge",
         "Automation & Orchestration"
@@ -10809,12 +10817,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 157,
+        "day_1": 149,
         "day_7": 1182,
-        "day_30": 11113,
+        "day_30": 11143,
         "percent_7": 1.43,
         "sparkline": [
-          73770,
           74399,
           74862,
           75396,
@@ -10843,7 +10850,8 @@
           83607,
           83784,
           83921,
-          84040
+          84040,
+          84070
         ]
       },
       "recommendation_reasons": [
@@ -10868,7 +10876,7 @@
       "content_url": "data/projects/1212769188.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -10885,9 +10893,9 @@
         "vibe-coding"
       ],
       "license": "MIT",
-      "stars": 66962,
-      "forks": 3427,
-      "open_issues": 100,
+      "stars": 66969,
+      "forks": 3426,
+      "open_issues": 101,
       "created_at": "2025-03-26T23:40:39Z",
       "pushed_at": "2026-12-25T16:15:26Z",
       "content_type": "MCP Server",
@@ -10933,7 +10941,7 @@
       "fit_score": 61,
       "recommendation_score": 72,
       "score_breakdown": {
-        "growth": 38,
+        "growth": 37,
         "heat": 93,
         "activity": 100,
         "community": 90,
@@ -10941,12 +10949,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 60,
-        "day_7": 334,
-        "day_30": 1501,
-        "percent_7": 0.5,
+        "day_1": 46,
+        "day_7": 325,
+        "day_30": 1508,
+        "percent_7": 0.49,
         "sparkline": [
-          65519,
           65554,
           65581,
           65643,
@@ -10975,12 +10982,13 @@
           66829,
           66874,
           66923,
-          66962
+          66962,
+          66969
         ]
       },
       "recommendation_reasons": [
         "提供 MCP Server，可直接接入 Agent",
-        "过去 7 天新增 334 Stars",
+        "过去 7 天新增 325 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -11000,7 +11008,7 @@
       "content_url": "data/projects/955620917.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -11015,11 +11023,11 @@
         "genai"
       ],
       "license": "MIT",
-      "stars": 41476,
+      "stars": 41474,
       "forks": 7419,
       "open_issues": 43,
       "created_at": "2024-12-20T13:37:15Z",
-      "pushed_at": "2026-12-24T11:30:12Z",
+      "pushed_at": "2026-12-26T05:37:02Z",
       "content_type": "模板或工作流",
       "ecosystem_layer": "Agents",
       "project_subtype": "Agent Framework",
@@ -11067,24 +11075,23 @@
       "local_first": false,
       "external_service_required": false,
       "setup_level": "easy",
-      "quality_score": 75,
+      "quality_score": 76,
       "fit_score": 65,
       "recommendation_score": 72,
       "score_breakdown": {
         "growth": 28,
         "heat": 92,
-        "activity": 98,
+        "activity": 100,
         "community": 96,
         "completeness": 100,
         "penalty": 0
       },
       "growth": {
-        "day_1": 12,
-        "day_7": 82,
-        "day_30": 733,
+        "day_1": 8,
+        "day_7": 83,
+        "day_30": 731,
         "percent_7": 0.2,
         "sparkline": [
-          40780,
           40817,
           40846,
           40876,
@@ -11113,12 +11120,13 @@
           41437,
           41455,
           41466,
-          41476
+          41476,
+          41474
         ]
       },
       "recommendation_reasons": [
         "适合研究数据与复现",
-        "过去 7 天新增 82 Stars",
+        "过去 7 天新增 83 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -11138,7 +11146,7 @@
       "content_url": "data/projects/906251482.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -11159,9 +11167,9 @@
         "superpowers"
       ],
       "license": "MIT",
-      "stars": 343715,
-      "forks": 30426,
-      "open_issues": 256,
+      "stars": 343783,
+      "forks": 30439,
+      "open_issues": 254,
       "created_at": "2025-10-09T19:45:18Z",
       "pushed_at": "2026-12-25T21:18:50Z",
       "content_type": "Framework / SDK",
@@ -11212,12 +11220,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 565,
-        "day_7": 3312,
-        "day_30": 17177,
-        "percent_7": 0.97,
+        "day_1": 484,
+        "day_7": 3262,
+        "day_30": 17245,
+        "percent_7": 0.96,
         "sparkline": [
-          327393,
           328230,
           328983,
           329776,
@@ -11246,11 +11253,12 @@
           342347,
           342888,
           343299,
-          343715
+          343715,
+          343783
         ]
       },
       "recommendation_reasons": [
-        "过去 7 天新增 3,312 Stars",
+        "过去 7 天新增 3,262 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -11269,136 +11277,7 @@
       "content_url": "data/projects/1073224795.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
-      "summary_status": "pending"
-    },
-    {
-      "id": 1061953414,
-      "full_name": "anthropics/skills",
-      "url": "https://github.com/anthropics/skills",
-      "homepage": null,
-      "description": "Public repository for Agent Skills",
-      "language": "Python",
-      "topics": [
-        "agent-skills"
-      ],
-      "license": null,
-      "stars": 212232,
-      "forks": 24745,
-      "open_issues": 1686,
-      "created_at": "2025-09-22T15:53:31Z",
-      "pushed_at": "2026-12-22T19:50:01Z",
-      "content_type": "MCP Server",
-      "ecosystem_layer": "Skills & Plugins",
-      "project_subtype": "Agent Skill",
-      "use_cases": [
-        "Agent Development",
-        "Automation",
-        "Learning"
-      ],
-      "functional_capabilities": [
-        "Automation & Orchestration"
-      ],
-      "summary_zh": null,
-      "summary_source": "github_description",
-      "features": {
-        "web_ui": true,
-        "api": true,
-        "sdk": false,
-        "cli": false,
-        "docker": false,
-        "self_host": false,
-        "gpu_required": false
-      },
-      "preview": null,
-      "primary_capability": "Skills & Prompts",
-      "capabilities": [
-        "Skills & Prompts",
-        "MCP & Connectors"
-      ],
-      "research_use_cases": [],
-      "integration_methods": [
-        "MCP",
-        "API"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "local_first": false,
-      "external_service_required": false,
-      "setup_level": "easy",
-      "quality_score": 73,
-      "fit_score": 67,
-      "recommendation_score": 71,
-      "score_breakdown": {
-        "growth": 53,
-        "heat": 100,
-        "activity": 94,
-        "community": 100,
-        "completeness": 60,
-        "penalty": 8
-      },
-      "growth": {
-        "day_1": 653,
-        "day_7": 2785,
-        "day_30": 11761,
-        "percent_7": 1.33,
-        "sparkline": [
-          200990,
-          201439,
-          201876,
-          202274,
-          202485,
-          202836,
-          203284,
-          203773,
-          204373,
-          204714,
-          205100,
-          205271,
-          205831,
-          206147,
-          206734,
-          207014,
-          207210,
-          207722,
-          207946,
-          208295,
-          208708,
-          209051,
-          209447,
-          209852,
-          210204,
-          210467,
-          210910,
-          211290,
-          211843,
-          212232
-        ]
-      },
-      "recommendation_reasons": [
-        "提供 MCP Server，可直接接入 Agent",
-        "过去 7 天新增 2,785 Stars",
-        "最近仍在活跃更新"
-      ],
-      "classification_evidence": [
-        "生态层: Skills & Plugins",
-        "项目类型: Agent Skill",
-        "命中 agent skill",
-        "命中 agent skills",
-        "命中 agent skill",
-        "Topics: agent-skills"
-      ],
-      "readme_excerpt": "> **Note:** This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see agentskills.io.\n\nSkills Skills are folders of instructions, scripts, and resources that Claude loads dynamically to improve performance on specialized tasks. Skills teach Claude how to complete specific tasks in a repeatable way, whether that's creating documents with your company's brand guidelines, analyzing data using your organization's specific workflows, or automating personal tasks.",
-      "readme_language": "en",
-      "readme_url": "https://github.com/anthropics/skills#readme",
-      "readme_hash": "1fca448ca17ccf901bd068c661209b15300bc5be3f039ba1a616c3a13a374ccb",
-      "summary_model": null,
-      "summary_updated_at": null,
-      "content_url": "data/projects/1061953414.json",
-      "guide_source": "metadata_fallback",
-      "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -11431,8 +11310,8 @@
         "subagents"
       ],
       "license": "MIT",
-      "stars": 44116,
-      "forks": 4663,
+      "stars": 44119,
+      "forks": 4664,
       "open_issues": 9,
       "created_at": "2025-07-24T23:28:14Z",
       "pushed_at": "2026-12-25T16:04:40Z",
@@ -11490,12 +11369,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 31,
-        "day_7": 193,
-        "day_30": 1226,
-        "percent_7": 0.44,
+        "day_1": 29,
+        "day_7": 188,
+        "day_30": 1229,
+        "percent_7": 0.43,
         "sparkline": [
-          42925,
           42986,
           43001,
           43058,
@@ -11524,11 +11402,12 @@
           44044,
           44071,
           44090,
-          44116
+          44116,
+          44119
         ]
       },
       "recommendation_reasons": [
-        "过去 7 天新增 193 Stars",
+        "过去 7 天新增 188 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -11548,7 +11427,136 @@
       "content_url": "data/projects/1025856648.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
+      "summary_status": "pending"
+    },
+    {
+      "id": 1061953414,
+      "full_name": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "homepage": null,
+      "description": "Public repository for Agent Skills",
+      "language": "Python",
+      "topics": [
+        "agent-skills"
+      ],
+      "license": null,
+      "stars": 212297,
+      "forks": 24752,
+      "open_issues": 1686,
+      "created_at": "2025-09-22T15:53:31Z",
+      "pushed_at": "2026-12-22T19:50:01Z",
+      "content_type": "MCP Server",
+      "ecosystem_layer": "Skills & Plugins",
+      "project_subtype": "Agent Skill",
+      "use_cases": [
+        "Agent Development",
+        "Automation",
+        "Learning"
+      ],
+      "functional_capabilities": [
+        "Automation & Orchestration"
+      ],
+      "summary_zh": null,
+      "summary_source": "github_description",
+      "features": {
+        "web_ui": true,
+        "api": true,
+        "sdk": false,
+        "cli": false,
+        "docker": false,
+        "self_host": false,
+        "gpu_required": false
+      },
+      "preview": null,
+      "primary_capability": "Skills & Prompts",
+      "capabilities": [
+        "Skills & Prompts",
+        "MCP & Connectors"
+      ],
+      "research_use_cases": [],
+      "integration_methods": [
+        "MCP",
+        "API"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "local_first": false,
+      "external_service_required": false,
+      "setup_level": "easy",
+      "quality_score": 72,
+      "fit_score": 67,
+      "recommendation_score": 70,
+      "score_breakdown": {
+        "growth": 52,
+        "heat": 100,
+        "activity": 94,
+        "community": 100,
+        "completeness": 60,
+        "penalty": 8
+      },
+      "growth": {
+        "day_1": 454,
+        "day_7": 2707,
+        "day_30": 11826,
+        "percent_7": 1.29,
+        "sparkline": [
+          201439,
+          201876,
+          202274,
+          202485,
+          202836,
+          203284,
+          203773,
+          204373,
+          204714,
+          205100,
+          205271,
+          205831,
+          206147,
+          206734,
+          207014,
+          207210,
+          207722,
+          207946,
+          208295,
+          208708,
+          209051,
+          209447,
+          209852,
+          210204,
+          210467,
+          210910,
+          211290,
+          211843,
+          212232,
+          212297
+        ]
+      },
+      "recommendation_reasons": [
+        "提供 MCP Server，可直接接入 Agent",
+        "过去 7 天新增 2,707 Stars",
+        "最近仍在活跃更新"
+      ],
+      "classification_evidence": [
+        "生态层: Skills & Plugins",
+        "项目类型: Agent Skill",
+        "命中 agent skill",
+        "命中 agent skills",
+        "命中 agent skill",
+        "Topics: agent-skills"
+      ],
+      "readme_excerpt": "> **Note:** This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see agentskills.io.\n\nSkills Skills are folders of instructions, scripts, and resources that Claude loads dynamically to improve performance on specialized tasks. Skills teach Claude how to complete specific tasks in a repeatable way, whether that's creating documents with your company's brand guidelines, analyzing data using your organization's specific workflows, or automating personal tasks.",
+      "readme_language": "en",
+      "readme_url": "https://github.com/anthropics/skills#readme",
+      "readme_hash": "1fca448ca17ccf901bd068c661209b15300bc5be3f039ba1a616c3a13a374ccb",
+      "summary_model": null,
+      "summary_updated_at": null,
+      "content_url": "data/projects/1061953414.json",
+      "guide_source": "metadata_fallback",
+      "guide_status": "partial",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -11581,9 +11589,9 @@
         "typescript"
       ],
       "license": "MIT",
-      "stars": 151188,
-      "forks": 25390,
-      "open_issues": 879,
+      "stars": 151193,
+      "forks": 25393,
+      "open_issues": 880,
       "created_at": "2022-10-17T02:58:36Z",
       "pushed_at": "2026-12-25T08:09:30Z",
       "content_type": "Framework / SDK",
@@ -11634,12 +11642,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 47,
-        "day_7": 236,
-        "day_30": 1198,
-        "percent_7": 0.16,
+        "day_1": 35,
+        "day_7": 259,
+        "day_30": 1203,
+        "percent_7": 0.17,
         "sparkline": [
-          150034,
           150092,
           150101,
           150149,
@@ -11668,11 +11675,12 @@
           151109,
           151144,
           151158,
-          151188
+          151188,
+          151193
         ]
       },
       "recommendation_reasons": [
-        "过去 7 天新增 236 Stars",
+        "过去 7 天新增 259 Stars",
         "最近仍在活跃更新",
         "配置成本中等"
       ],
@@ -11692,7 +11700,7 @@
       "content_url": "data/projects/552661142.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -11704,11 +11712,11 @@
       "language": "TypeScript",
       "topics": [],
       "license": "MIT",
-      "stars": 34666,
-      "forks": 5133,
-      "open_issues": 1559,
+      "stars": 34672,
+      "forks": 5132,
+      "open_issues": 1552,
       "created_at": "2026-04-05T14:40:56Z",
-      "pushed_at": "2026-12-25T22:43:14Z",
+      "pushed_at": "2026-12-26T05:34:48Z",
       "content_type": "可运行工具",
       "ecosystem_layer": "Agents",
       "project_subtype": "Coding Agent",
@@ -11769,10 +11777,10 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 27,
-        "day_7": 155,
+        "day_1": 25,
+        "day_7": 153,
         "day_30": null,
-        "percent_7": 0.45,
+        "percent_7": 0.44,
         "sparkline": [
           33891,
           33947,
@@ -11795,13 +11803,14 @@
           34611,
           34626,
           34647,
-          34666
+          34666,
+          34672
         ]
       },
       "recommendation_reasons": [
         "适合论文检索与阅读",
         "支持本地或自托管运行",
-        "过去 7 天新增 155 Stars",
+        "过去 7 天新增 153 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -11819,132 +11828,7 @@
       "content_url": "data/projects/1202057891.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
-      "summary_status": "pending"
-    },
-    {
-      "id": 1148788086,
-      "full_name": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "homepage": "https://aihero.dev/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "language": "Shell",
-      "topics": [],
-      "license": "MIT",
-      "stars": 357485,
-      "forks": 30259,
-      "open_issues": 238,
-      "created_at": "2026-02-03T11:15:53Z",
-      "pushed_at": "2026-12-23T14:30:54Z",
-      "content_type": "Skill Pack",
-      "ecosystem_layer": "Skills & Plugins",
-      "project_subtype": "Agent Skill",
-      "use_cases": [
-        "Agent Development",
-        "Coding",
-        "Research & Literature",
-        "Knowledge Management",
-        "Automation"
-      ],
-      "functional_capabilities": [
-        "Coding & Developer Tools",
-        "Browser & Computer Use",
-        "Search & Research",
-        "Memory & Knowledge",
-        "Automation & Orchestration"
-      ],
-      "summary_zh": null,
-      "summary_source": "github_description",
-      "features": {
-        "web_ui": true,
-        "api": false,
-        "sdk": false,
-        "cli": false,
-        "docker": false,
-        "self_host": false,
-        "gpu_required": false
-      },
-      "preview": null,
-      "primary_capability": "Skills & Prompts",
-      "capabilities": [
-        "Skills & Prompts"
-      ],
-      "research_use_cases": [],
-      "integration_methods": [],
-      "platforms": [],
-      "local_first": false,
-      "external_service_required": false,
-      "setup_level": "medium",
-      "quality_score": 85,
-      "fit_score": 38,
-      "recommendation_score": 69,
-      "score_breakdown": {
-        "growth": 58,
-        "heat": 100,
-        "activity": 96,
-        "community": 100,
-        "completeness": 80,
-        "penalty": 0
-      },
-      "growth": {
-        "day_1": 811,
-        "day_7": 5520,
-        "day_30": 24661,
-        "percent_7": 1.57,
-        "sparkline": [
-          333544,
-          334210,
-          334687,
-          335461,
-          335853,
-          336446,
-          337216,
-          338095,
-          339407,
-          340363,
-          341144,
-          341508,
-          342751,
-          343312,
-          344396,
-          344848,
-          345250,
-          346269,
-          346863,
-          347809,
-          349476,
-          350759,
-          351965,
-          352953,
-          353770,
-          354390,
-          355418,
-          356186,
-          356902,
-          357485
-        ]
-      },
-      "recommendation_reasons": [
-        "过去 7 天新增 5,520 Stars",
-        "最近仍在活跃更新",
-        "配置成本中等"
-      ],
-      "classification_evidence": [
-        "生态层: Skills & Plugins",
-        "项目类型: Agent Skill",
-        "命中 agent skill",
-        "命中 agent skills"
-      ],
-      "readme_excerpt": "My agent skills that I use every day to do real engineering - not vibe coding.\n\nDeveloping real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve.",
-      "readme_language": "en",
-      "readme_url": "https://github.com/mattpocock/skills#readme",
-      "readme_hash": "de0a26b5b6420a38a0cd028f63bc3e0ab253d1178d299e9b0b1c74b3e23fa5a3",
-      "summary_model": null,
-      "summary_updated_at": null,
-      "content_url": "data/projects/1148788086.json",
-      "guide_source": "metadata_fallback",
-      "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -11975,9 +11859,9 @@
         "workspace-manager"
       ],
       "license": "Apache-2.0",
-      "stars": 56485,
-      "forks": 4541,
-      "open_issues": 641,
+      "stars": 56500,
+      "forks": 4543,
+      "open_issues": 643,
       "created_at": "2026-03-27T17:54:33Z",
       "pushed_at": "2026-12-05T21:06:12Z",
       "content_type": "Skill Pack",
@@ -12034,12 +11918,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 160,
-        "day_7": 623,
-        "day_30": 3633,
-        "percent_7": 1.12,
+        "day_1": 144,
+        "day_7": 620,
+        "day_30": 3648,
+        "percent_7": 1.11,
         "sparkline": [
-          53042,
           53256,
           53401,
           53513,
@@ -12068,12 +11951,13 @@
           56210,
           56272,
           56356,
-          56485
+          56485,
+          56500
         ]
       },
       "recommendation_reasons": [
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 623 Stars"
+        "过去 7 天新增 620 Stars"
       ],
       "classification_evidence": [
         "生态层: Infrastructure",
@@ -12092,158 +11976,7 @@
       "content_url": "data/projects/1193909050.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
-      "summary_status": "pending"
-    },
-    {
-      "id": 953521037,
-      "full_name": "DayuanJiang/next-ai-draw-io",
-      "url": "https://github.com/DayuanJiang/next-ai-draw-io",
-      "homepage": "https://next-ai-drawio.jiang.jp/",
-      "description": "Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.",
-      "language": "TypeScript",
-      "topics": [
-        "ai",
-        "architecture-diagram",
-        "claude-code",
-        "deepseek-harness",
-        "diagram-generator",
-        "diagrams",
-        "draw-io",
-        "drawio",
-        "dsh-plugin",
-        "electron",
-        "flowchart",
-        "gemini-cli-extension",
-        "llm",
-        "mcp",
-        "mcp-server",
-        "nextjs"
-      ],
-      "license": "Apache-2.0",
-      "stars": 37712,
-      "forks": 3803,
-      "open_issues": 36,
-      "created_at": "2025-03-23T15:03:48Z",
-      "pushed_at": "2026-12-25T02:57:45Z",
-      "content_type": "MCP Server",
-      "ecosystem_layer": "MCP & Connectors",
-      "project_subtype": "MCP Server",
-      "use_cases": [
-        "Agent Development",
-        "Knowledge Management"
-      ],
-      "functional_capabilities": [
-        "Browser & Computer Use",
-        "Memory & Knowledge",
-        "Evaluation, Observability & Safety"
-      ],
-      "summary_zh": null,
-      "summary_source": "github_description",
-      "features": {
-        "web_ui": true,
-        "api": true,
-        "sdk": false,
-        "cli": true,
-        "docker": true,
-        "self_host": true,
-        "gpu_required": false
-      },
-      "preview": null,
-      "primary_capability": "MCP & Connectors",
-      "capabilities": [
-        "MCP & Connectors"
-      ],
-      "research_use_cases": [],
-      "integration_methods": [
-        "MCP",
-        "CLI",
-        "API",
-        "Docker"
-      ],
-      "platforms": [
-        "Windows",
-        "macOS",
-        "Linux",
-        "Web",
-        "Docker"
-      ],
-      "local_first": true,
-      "external_service_required": false,
-      "setup_level": "advanced",
-      "quality_score": 75,
-      "fit_score": 58,
-      "recommendation_score": 69,
-      "score_breakdown": {
-        "growth": 29,
-        "heat": 90,
-        "activity": 100,
-        "community": 91,
-        "completeness": 100,
-        "penalty": 0
-      },
-      "growth": {
-        "day_1": 14,
-        "day_7": 88,
-        "day_30": 529,
-        "percent_7": 0.23,
-        "sparkline": [
-          37197,
-          37216,
-          37223,
-          37241,
-          37254,
-          37263,
-          37288,
-          37329,
-          37360,
-          37370,
-          37385,
-          37406,
-          37449,
-          37465,
-          37501,
-          37511,
-          37519,
-          37536,
-          37556,
-          37571,
-          37598,
-          37614,
-          37624,
-          37630,
-          37640,
-          37651,
-          37669,
-          37686,
-          37698,
-          37712
-        ]
-      },
-      "recommendation_reasons": [
-        "提供 MCP Server，可直接接入 Agent",
-        "支持本地或自托管运行",
-        "文档中提供 Windows 支持信号",
-        "过去 7 天新增 88 Stars"
-      ],
-      "classification_evidence": [
-        "生态层: MCP & Connectors",
-        "项目类型: MCP Server",
-        "命中 mcp",
-        "命中 mcp server",
-        "命中 model context protocol",
-        "Topics: ai, architecture-diagram, claude-code, deepseek-harness"
-      ],
-      "readme_excerpt": "**Draw and edit draw.io diagrams by chatting with an AI.**\n\nhttps://github.com/user-attachments/assets/66b9f12f-219f-4d62-acc0-0725e6850eec",
-      "readme_language": "en",
-      "readme_url": "https://github.com/DayuanJiang/next-ai-draw-io#readme",
-      "readme_hash": "f1b0b9ef6ee3cca633e24bbfa6a7bee4441bb8d5e194c67d210d21e8730db8df",
-      "summary_model": null,
-      "summary_updated_at": null,
-      "content_url": "data/projects/953521037.json",
-      "guide_source": "metadata_fallback",
-      "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -12259,9 +11992,9 @@
         "mcp-server"
       ],
       "license": "MIT",
-      "stars": 35548,
-      "forks": 5639,
-      "open_issues": 554,
+      "stars": 35549,
+      "forks": 5640,
+      "open_issues": 556,
       "created_at": "2025-03-04T16:42:04Z",
       "pushed_at": "2026-12-24T16:24:22Z",
       "content_type": "MCP Server",
@@ -12310,7 +12043,7 @@
       "fit_score": 60,
       "recommendation_score": 69,
       "score_breakdown": {
-        "growth": 34,
+        "growth": 33,
         "heat": 90,
         "activity": 98,
         "community": 94,
@@ -12318,12 +12051,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 35,
-        "day_7": 178,
-        "day_30": 796,
-        "percent_7": 0.5,
+        "day_1": 29,
+        "day_7": 167,
+        "day_30": 797,
+        "percent_7": 0.47,
         "sparkline": [
-          34784,
           34806,
           34811,
           34843,
@@ -12352,12 +12084,13 @@
           35482,
           35507,
           35520,
-          35548
+          35548,
+          35549
         ]
       },
       "recommendation_reasons": [
         "提供 MCP Server，可直接接入 Agent",
-        "过去 7 天新增 178 Stars",
+        "过去 7 天新增 167 Stars",
         "最近仍在活跃更新",
         "配置成本中等"
       ],
@@ -12378,7 +12111,132 @@
       "content_url": "data/projects/942771284.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
+      "summary_status": "pending"
+    },
+    {
+      "id": 1148788086,
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "homepage": "https://aihero.dev/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "topics": [],
+      "license": "MIT",
+      "stars": 357624,
+      "forks": 30268,
+      "open_issues": 238,
+      "created_at": "2026-02-03T11:15:53Z",
+      "pushed_at": "2026-12-23T14:30:54Z",
+      "content_type": "Skill Pack",
+      "ecosystem_layer": "Skills & Plugins",
+      "project_subtype": "Agent Skill",
+      "use_cases": [
+        "Agent Development",
+        "Coding",
+        "Research & Literature",
+        "Knowledge Management",
+        "Automation"
+      ],
+      "functional_capabilities": [
+        "Coding & Developer Tools",
+        "Browser & Computer Use",
+        "Search & Research",
+        "Memory & Knowledge",
+        "Automation & Orchestration"
+      ],
+      "summary_zh": null,
+      "summary_source": "github_description",
+      "features": {
+        "web_ui": true,
+        "api": false,
+        "sdk": false,
+        "cli": false,
+        "docker": false,
+        "self_host": false,
+        "gpu_required": false
+      },
+      "preview": null,
+      "primary_capability": "Skills & Prompts",
+      "capabilities": [
+        "Skills & Prompts"
+      ],
+      "research_use_cases": [],
+      "integration_methods": [],
+      "platforms": [],
+      "local_first": false,
+      "external_service_required": false,
+      "setup_level": "medium",
+      "quality_score": 84,
+      "fit_score": 38,
+      "recommendation_score": 68,
+      "score_breakdown": {
+        "growth": 57,
+        "heat": 100,
+        "activity": 96,
+        "community": 100,
+        "completeness": 80,
+        "penalty": 0
+      },
+      "growth": {
+        "day_1": 722,
+        "day_7": 5409,
+        "day_30": 24800,
+        "percent_7": 1.54,
+        "sparkline": [
+          334210,
+          334687,
+          335461,
+          335853,
+          336446,
+          337216,
+          338095,
+          339407,
+          340363,
+          341144,
+          341508,
+          342751,
+          343312,
+          344396,
+          344848,
+          345250,
+          346269,
+          346863,
+          347809,
+          349476,
+          350759,
+          351965,
+          352953,
+          353770,
+          354390,
+          355418,
+          356186,
+          356902,
+          357485,
+          357624
+        ]
+      },
+      "recommendation_reasons": [
+        "过去 7 天新增 5,409 Stars",
+        "最近仍在活跃更新",
+        "配置成本中等"
+      ],
+      "classification_evidence": [
+        "生态层: Skills & Plugins",
+        "项目类型: Agent Skill",
+        "命中 agent skill",
+        "命中 agent skills"
+      ],
+      "readme_excerpt": "My agent skills that I use every day to do real engineering - not vibe coding.\n\nDeveloping real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve.",
+      "readme_language": "en",
+      "readme_url": "https://github.com/mattpocock/skills#readme",
+      "readme_hash": "de0a26b5b6420a38a0cd028f63bc3e0ab253d1178d299e9b0b1c74b3e23fa5a3",
+      "summary_model": null,
+      "summary_updated_at": null,
+      "content_url": "data/projects/1148788086.json",
+      "guide_source": "metadata_fallback",
+      "guide_status": "partial",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -12401,11 +12259,11 @@
         "vibe-coding"
       ],
       "license": "NOASSERTION",
-      "stars": 41435,
-      "forks": 3686,
-      "open_issues": 203,
+      "stars": 41436,
+      "forks": 3685,
+      "open_issues": 214,
       "created_at": "2026-01-09T03:36:29Z",
-      "pushed_at": "2026-12-25T15:56:34Z",
+      "pushed_at": "2026-12-26T05:41:52Z",
       "content_type": "MCP Server",
       "ecosystem_layer": "Infrastructure",
       "project_subtype": "Automation & Orchestration",
@@ -12453,7 +12311,7 @@
       "fit_score": 60,
       "recommendation_score": 68,
       "score_breakdown": {
-        "growth": 24,
+        "growth": 23,
         "heat": 90,
         "activity": 100,
         "community": 91,
@@ -12461,12 +12319,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 18,
-        "day_7": 40,
-        "day_30": 373,
-        "percent_7": 0.1,
+        "day_1": 17,
+        "day_7": 37,
+        "day_30": 374,
+        "percent_7": 0.09,
         "sparkline": [
-          41081,
           41097,
           41108,
           41122,
@@ -12495,12 +12352,13 @@
           41409,
           41416,
           41419,
-          41435
+          41435,
+          41436
         ]
       },
       "recommendation_reasons": [
         "提供 MCP Server，可直接接入 Agent",
-        "过去 7 天新增 40 Stars",
+        "过去 7 天新增 37 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -12514,13 +12372,164 @@
       "readme_excerpt": "> **For Codex users:** Check out oh-my-codex — the same orchestration experience for OpenAI Codex CLI.\n\n> **Liked OmC but found it a bit overkill? Try gajae-code.** > Keeps Claude OAuth as-is while being faster, cheaper, simpler, and more powerful — with an SDK-based integration path built for OpenClaw, Hermes, Grokbot, and similar agent runtimes.",
       "readme_language": "en",
       "readme_url": "https://github.com/Yeachan-Heo/oh-my-claudecode#readme",
-      "readme_hash": "716062411bb4aee9bc8b7ee2683871b52ef439220092c98c8980ebf1cabdacdc",
+      "readme_hash": "9068581388bf92245f511e0239ee18d8ce03580c284cbe5c7fe8c275778b3b55",
       "summary_model": null,
       "summary_updated_at": null,
       "content_url": "data/projects/1130809465.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
+      "summary_status": "pending"
+    },
+    {
+      "id": 953521037,
+      "full_name": "DayuanJiang/next-ai-draw-io",
+      "url": "https://github.com/DayuanJiang/next-ai-draw-io",
+      "homepage": "https://next-ai-drawio.jiang.jp/",
+      "description": "Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.",
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "architecture-diagram",
+        "claude-code",
+        "deepseek-harness",
+        "diagram-generator",
+        "diagrams",
+        "draw-io",
+        "drawio",
+        "dsh-plugin",
+        "electron",
+        "flowchart",
+        "gemini-cli-extension",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "nextjs"
+      ],
+      "license": "Apache-2.0",
+      "stars": 37716,
+      "forks": 3804,
+      "open_issues": 35,
+      "created_at": "2025-03-23T15:03:48Z",
+      "pushed_at": "2026-12-25T02:57:45Z",
+      "content_type": "MCP Server",
+      "ecosystem_layer": "MCP & Connectors",
+      "project_subtype": "MCP Server",
+      "use_cases": [
+        "Agent Development",
+        "Knowledge Management"
+      ],
+      "functional_capabilities": [
+        "Browser & Computer Use",
+        "Memory & Knowledge",
+        "Evaluation, Observability & Safety"
+      ],
+      "summary_zh": null,
+      "summary_source": "github_description",
+      "features": {
+        "web_ui": true,
+        "api": true,
+        "sdk": false,
+        "cli": true,
+        "docker": true,
+        "self_host": true,
+        "gpu_required": false
+      },
+      "preview": null,
+      "primary_capability": "MCP & Connectors",
+      "capabilities": [
+        "MCP & Connectors"
+      ],
+      "research_use_cases": [],
+      "integration_methods": [
+        "MCP",
+        "CLI",
+        "API",
+        "Docker"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Web",
+        "Docker"
+      ],
+      "local_first": true,
+      "external_service_required": false,
+      "setup_level": "advanced",
+      "quality_score": 74,
+      "fit_score": 58,
+      "recommendation_score": 68,
+      "score_breakdown": {
+        "growth": 29,
+        "heat": 90,
+        "activity": 98,
+        "community": 91,
+        "completeness": 100,
+        "penalty": 0
+      },
+      "growth": {
+        "day_1": 18,
+        "day_7": 93,
+        "day_30": 533,
+        "percent_7": 0.25,
+        "sparkline": [
+          37216,
+          37223,
+          37241,
+          37254,
+          37263,
+          37288,
+          37329,
+          37360,
+          37370,
+          37385,
+          37406,
+          37449,
+          37465,
+          37501,
+          37511,
+          37519,
+          37536,
+          37556,
+          37571,
+          37598,
+          37614,
+          37624,
+          37630,
+          37640,
+          37651,
+          37669,
+          37686,
+          37698,
+          37712,
+          37716
+        ]
+      },
+      "recommendation_reasons": [
+        "提供 MCP Server，可直接接入 Agent",
+        "支持本地或自托管运行",
+        "文档中提供 Windows 支持信号",
+        "过去 7 天新增 93 Stars"
+      ],
+      "classification_evidence": [
+        "生态层: MCP & Connectors",
+        "项目类型: MCP Server",
+        "命中 mcp",
+        "命中 mcp server",
+        "命中 model context protocol",
+        "Topics: ai, architecture-diagram, claude-code, deepseek-harness"
+      ],
+      "readme_excerpt": "**Draw and edit draw.io diagrams by chatting with an AI.**\n\nhttps://github.com/user-attachments/assets/66b9f12f-219f-4d62-acc0-0725e6850eec",
+      "readme_language": "en",
+      "readme_url": "https://github.com/DayuanJiang/next-ai-draw-io#readme",
+      "readme_hash": "f1b0b9ef6ee3cca633e24bbfa6a7bee4441bb8d5e194c67d210d21e8730db8df",
+      "summary_model": null,
+      "summary_updated_at": null,
+      "content_url": "data/projects/953521037.json",
+      "guide_source": "metadata_fallback",
+      "guide_status": "partial",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -12548,11 +12557,11 @@
         "workflows"
       ],
       "license": "Apache-2.0",
-      "stars": 32610,
+      "stars": 32611,
       "forks": 1126,
-      "open_issues": 324,
+      "open_issues": 325,
       "created_at": "2023-12-08T06:06:09Z",
-      "pushed_at": "2026-12-25T19:08:43Z",
+      "pushed_at": "2026-12-26T04:01:20Z",
       "content_type": "Framework / SDK",
       "ecosystem_layer": "Infrastructure",
       "project_subtype": "Safety & Sandbox",
@@ -12616,12 +12625,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 1,
-        "day_7": 18,
-        "day_30": 102,
+        "day_1": 4,
+        "day_7": 19,
+        "day_30": 103,
         "percent_7": 0.06,
         "sparkline": [
-          32514,
           32518,
           32521,
           32523,
@@ -12650,13 +12658,14 @@
           32606,
           32607,
           32607,
-          32610
+          32610,
+          32611
         ]
       },
       "recommendation_reasons": [
         "支持本地或自托管运行",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 18 Stars",
+        "过去 7 天新增 19 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -12676,7 +12685,7 @@
       "content_url": "data/projects/728981719.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -12757,18 +12766,17 @@
       "score_breakdown": {
         "growth": 23,
         "heat": 96,
-        "activity": 60,
+        "activity": 58,
         "community": 96,
         "completeness": 100,
         "penalty": 0
       },
       "growth": {
-        "day_1": 11,
-        "day_7": 37,
+        "day_1": 7,
+        "day_7": 35,
         "day_30": 264,
         "percent_7": 0.05,
         "sparkline": [
-          74830,
           74839,
           74848,
           74870,
@@ -12797,12 +12805,13 @@
           75069,
           75072,
           75078,
+          75085,
           75085
         ]
       },
       "recommendation_reasons": [
         "提供 MCP Server，可直接接入 Agent",
-        "过去 7 天新增 37 Stars"
+        "过去 7 天新增 35 Stars"
       ],
       "classification_evidence": [
         "生态层: Agents",
@@ -12820,7 +12829,7 @@
       "content_url": "data/projects/107111421.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -12838,9 +12847,9 @@
         "coding"
       ],
       "license": "NOASSERTION",
-      "stars": 34879,
+      "stars": 34881,
       "forks": 9130,
-      "open_issues": 59,
+      "open_issues": 58,
       "created_at": "2026-04-01T03:15:49Z",
       "pushed_at": "2026-12-24T23:34:12Z",
       "content_type": "可运行工具",
@@ -12892,18 +12901,17 @@
       "score_breakdown": {
         "growth": 25,
         "heat": 91,
-        "activity": 100,
+        "activity": 98,
         "community": 98,
         "completeness": 100,
         "penalty": 0
       },
       "growth": {
-        "day_1": 1,
-        "day_7": 48,
-        "day_30": 342,
-        "percent_7": 0.14,
+        "day_1": 2,
+        "day_7": 51,
+        "day_30": 344,
+        "percent_7": 0.15,
         "sparkline": [
-          34550,
           34561,
           34567,
           34590,
@@ -12932,12 +12940,13 @@
           34870,
           34881,
           34879,
-          34879
+          34879,
+          34881
         ]
       },
       "recommendation_reasons": [
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 48 Stars",
+        "过去 7 天新增 51 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -12955,7 +12964,7 @@
       "content_url": "data/projects/1197990888.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -12975,7 +12984,7 @@
       ],
       "license": "MIT",
       "stars": 42528,
-      "forks": 6777,
+      "forks": 6776,
       "open_issues": 148,
       "created_at": "2024-10-21T10:43:24Z",
       "pushed_at": "2026-11-01T04:39:16Z",
@@ -13047,12 +13056,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 16,
-        "day_7": 70,
+        "day_1": 10,
+        "day_7": 67,
         "day_30": 394,
         "percent_7": 0.16,
         "sparkline": [
-          42151,
           42163,
           42169,
           42189,
@@ -13081,6 +13089,7 @@
           42496,
           42510,
           42518,
+          42528,
           42528
         ]
       },
@@ -13088,7 +13097,7 @@
         "提供 MCP Server，可直接接入 Agent",
         "适合文献与引用管理",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 70 Stars"
+        "过去 7 天新增 67 Stars"
       ],
       "classification_evidence": [
         "生态层: MCP & Connectors",
@@ -13107,7 +13116,158 @@
       "content_url": "data/projects/876064934.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
+      "summary_status": "pending"
+    },
+    {
+      "id": 655515393,
+      "full_name": "CopilotKit/CopilotKit",
+      "url": "https://github.com/CopilotKit/CopilotKit",
+      "homepage": "https://docs.copilotkit.ai",
+      "description": "The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol",
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "agent-native",
+        "agentic-ai",
+        "agents",
+        "ai",
+        "ai-agent",
+        "ai-assistant",
+        "assistant",
+        "assistant-chat-bots",
+        "copilot",
+        "copilot-chat",
+        "generative-ui",
+        "js",
+        "llm",
+        "nextjs",
+        "open-source",
+        "react",
+        "reactjs",
+        "ts",
+        "typescript"
+      ],
+      "license": "MIT",
+      "stars": 39408,
+      "forks": 4930,
+      "open_issues": 505,
+      "created_at": "2023-06-19T04:08:31Z",
+      "pushed_at": "2026-12-26T03:15:17Z",
+      "content_type": "Framework / SDK",
+      "ecosystem_layer": "Agents",
+      "project_subtype": "Agent Framework",
+      "use_cases": [
+        "Agent Development",
+        "Coding",
+        "Learning"
+      ],
+      "functional_capabilities": [
+        "Coding & Developer Tools",
+        "Browser & Computer Use",
+        "Memory & Knowledge",
+        "Evaluation, Observability & Safety"
+      ],
+      "summary_zh": null,
+      "summary_source": "github_description",
+      "features": {
+        "web_ui": false,
+        "api": true,
+        "sdk": true,
+        "cli": true,
+        "docker": false,
+        "self_host": true,
+        "gpu_required": false
+      },
+      "preview": null,
+      "primary_capability": "Agent Core",
+      "capabilities": [
+        "Agent Core"
+      ],
+      "research_use_cases": [],
+      "integration_methods": [
+        "CLI",
+        "API"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "local_first": true,
+      "external_service_required": true,
+      "setup_level": "advanced",
+      "quality_score": 75,
+      "fit_score": 46,
+      "recommendation_score": 65,
+      "score_breakdown": {
+        "growth": 28,
+        "heat": 91,
+        "activity": 100,
+        "community": 93,
+        "completeness": 100,
+        "penalty": 0
+      },
+      "growth": {
+        "day_1": 7,
+        "day_7": 81,
+        "day_30": 433,
+        "percent_7": 0.21,
+        "sparkline": [
+          39015,
+          39032,
+          39049,
+          39058,
+          39066,
+          39081,
+          39108,
+          39135,
+          39144,
+          39156,
+          39161,
+          39197,
+          39209,
+          39228,
+          39241,
+          39254,
+          39263,
+          39271,
+          39289,
+          39304,
+          39315,
+          39332,
+          39338,
+          39348,
+          39357,
+          39380,
+          39392,
+          39401,
+          39409,
+          39408
+        ]
+      },
+      "recommendation_reasons": [
+        "支持本地或自托管运行",
+        "过去 7 天新增 81 Stars",
+        "最近仍在活跃更新",
+        "部署涉及进阶基础设施"
+      ],
+      "classification_evidence": [
+        "生态层: Agents",
+        "项目类型: Agent Framework",
+        "命中 ai agent",
+        "命中 agentic",
+        "命中 ai agent",
+        "Topics: agent, agent-native, agentic-ai, agents"
+      ],
+      "readme_excerpt": "**Docs** · **Examples** · **Intelligence** · **OpenBot** · **Discord**\n\n**CopilotKit is the open-source stack for putting AI agents in front of real users.** Bring the agent you already built, on any framework, and give it chat, generative UI, shared state, and human-in-the-loop in React, Angular, Vue, React Native, Slack, and Microsoft Teams.",
+      "readme_language": "en",
+      "readme_url": "https://github.com/CopilotKit/CopilotKit#readme",
+      "readme_hash": "b3cd01c547e389714cfc1b242a2fda215a7e6d255ee5a8b20e36cc93fbfe31f2",
+      "summary_model": null,
+      "summary_updated_at": null,
+      "content_url": "data/projects/655515393.json",
+      "guide_source": "metadata_fallback",
+      "guide_status": "partial",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -13119,11 +13279,11 @@
       "language": "TypeScript",
       "topics": [],
       "license": "MIT",
-      "stars": 33989,
+      "stars": 33988,
       "forks": 2542,
-      "open_issues": 5,
+      "open_issues": 9,
       "created_at": "2026-02-02T14:21:18Z",
-      "pushed_at": "2026-12-25T22:51:24Z",
+      "pushed_at": "2026-12-26T05:24:33Z",
       "content_type": "Framework / SDK",
       "ecosystem_layer": "Agents",
       "project_subtype": "General Agent",
@@ -13178,12 +13338,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 4,
-        "day_7": 28,
-        "day_30": 138,
+        "day_1": 3,
+        "day_7": 26,
+        "day_30": 137,
         "percent_7": 0.08,
         "sparkline": [
-          33854,
           33854,
           33855,
           33869,
@@ -13212,12 +13371,13 @@
           33975,
           33981,
           33985,
-          33989
+          33989,
+          33988
         ]
       },
       "recommendation_reasons": [
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 28 Stars",
+        "过去 7 天新增 26 Stars",
         "最近仍在活跃更新"
       ],
       "classification_evidence": [
@@ -13235,7 +13395,7 @@
       "content_url": "data/projects/1148052330.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -13268,8 +13428,8 @@
         "terminal-app"
       ],
       "license": "MIT",
-      "stars": 32953,
-      "forks": 4806,
+      "stars": 32951,
+      "forks": 4805,
       "open_issues": 3,
       "created_at": "2024-08-04T12:15:06Z",
       "pushed_at": "2026-12-22T12:12:10Z",
@@ -13314,7 +13474,7 @@
       "fit_score": 55,
       "recommendation_score": 65,
       "score_breakdown": {
-        "growth": 26,
+        "growth": 27,
         "heat": 89,
         "activity": 94,
         "community": 93,
@@ -13322,12 +13482,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 6,
-        "day_7": 62,
-        "day_30": 310,
-        "percent_7": 0.19,
+        "day_1": 1,
+        "day_7": 65,
+        "day_30": 308,
+        "percent_7": 0.2,
         "sparkline": [
-          32659,
           32667,
           32668,
           32676,
@@ -13356,12 +13515,13 @@
           32929,
           32938,
           32950,
-          32953
+          32953,
+          32951
         ]
       },
       "recommendation_reasons": [
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 62 Stars",
+        "过去 7 天新增 65 Stars",
         "最近仍在活跃更新",
         "配置成本中等"
       ],
@@ -13382,7 +13542,7 @@
       "content_url": "data/projects/837911756.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -13460,7 +13620,7 @@
       "fit_score": 57,
       "recommendation_score": 65,
       "score_breakdown": {
-        "growth": 30,
+        "growth": 31,
         "heat": 87,
         "activity": 79,
         "community": 87,
@@ -13468,12 +13628,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 18,
-        "day_7": 110,
+        "day_1": 9,
+        "day_7": 113,
         "day_30": 449,
         "percent_7": 0.34,
         "sparkline": [
-          32529,
           32547,
           32551,
           32572,
@@ -13502,11 +13661,12 @@
           32877,
           32898,
           32925,
+          32934,
           32934
         ]
       },
       "recommendation_reasons": [
-        "过去 7 天新增 110 Stars"
+        "过去 7 天新增 113 Stars"
       ],
       "classification_evidence": [
         "生态层: Skills & Plugins",
@@ -13525,7 +13685,7 @@
       "content_url": "data/projects/1171026502.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -13548,8 +13708,8 @@
         "tutorial"
       ],
       "license": "MIT",
-      "stars": 82042,
-      "forks": 13008,
+      "stars": 82047,
+      "forks": 13009,
       "open_issues": 133,
       "created_at": "2025-06-29T15:34:15Z",
       "pushed_at": "2026-11-15T13:41:46Z",
@@ -13609,12 +13769,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 51,
-        "day_7": 230,
-        "day_30": 1148,
+        "day_1": 47,
+        "day_7": 228,
+        "day_30": 1153,
         "percent_7": 0.28,
         "sparkline": [
-          80948,
           80994,
           81016,
           81055,
@@ -13643,12 +13802,13 @@
           81928,
           81954,
           82000,
-          82042
+          82042,
+          82047
         ]
       },
       "recommendation_reasons": [
         "适合学习工作流",
-        "过去 7 天新增 230 Stars"
+        "过去 7 天新增 228 Stars"
       ],
       "classification_evidence": [
         "生态层: Agents",
@@ -13667,158 +13827,7 @@
       "content_url": "data/projects/1010681419.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
-      "summary_status": "pending"
-    },
-    {
-      "id": 655515393,
-      "full_name": "CopilotKit/CopilotKit",
-      "url": "https://github.com/CopilotKit/CopilotKit",
-      "homepage": "https://docs.copilotkit.ai",
-      "description": "The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol",
-      "language": "TypeScript",
-      "topics": [
-        "agent",
-        "agent-native",
-        "agentic-ai",
-        "agents",
-        "ai",
-        "ai-agent",
-        "ai-assistant",
-        "assistant",
-        "assistant-chat-bots",
-        "copilot",
-        "copilot-chat",
-        "generative-ui",
-        "js",
-        "llm",
-        "nextjs",
-        "open-source",
-        "react",
-        "reactjs",
-        "ts",
-        "typescript"
-      ],
-      "license": "MIT",
-      "stars": 39409,
-      "forks": 4929,
-      "open_issues": 503,
-      "created_at": "2023-06-19T04:08:31Z",
-      "pushed_at": "2026-12-23T19:28:06Z",
-      "content_type": "Framework / SDK",
-      "ecosystem_layer": "Agents",
-      "project_subtype": "Agent Framework",
-      "use_cases": [
-        "Agent Development",
-        "Coding",
-        "Learning"
-      ],
-      "functional_capabilities": [
-        "Coding & Developer Tools",
-        "Browser & Computer Use",
-        "Memory & Knowledge",
-        "Evaluation, Observability & Safety"
-      ],
-      "summary_zh": null,
-      "summary_source": "github_description",
-      "features": {
-        "web_ui": false,
-        "api": true,
-        "sdk": true,
-        "cli": true,
-        "docker": false,
-        "self_host": true,
-        "gpu_required": false
-      },
-      "preview": null,
-      "primary_capability": "Agent Core",
-      "capabilities": [
-        "Agent Core"
-      ],
-      "research_use_cases": [],
-      "integration_methods": [
-        "CLI",
-        "API"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "local_first": true,
-      "external_service_required": true,
-      "setup_level": "advanced",
-      "quality_score": 74,
-      "fit_score": 46,
-      "recommendation_score": 64,
-      "score_breakdown": {
-        "growth": 28,
-        "heat": 91,
-        "activity": 96,
-        "community": 93,
-        "completeness": 100,
-        "penalty": 0
-      },
-      "growth": {
-        "day_1": 11,
-        "day_7": 77,
-        "day_30": 434,
-        "percent_7": 0.2,
-        "sparkline": [
-          38995,
-          39015,
-          39032,
-          39049,
-          39058,
-          39066,
-          39081,
-          39108,
-          39135,
-          39144,
-          39156,
-          39161,
-          39197,
-          39209,
-          39228,
-          39241,
-          39254,
-          39263,
-          39271,
-          39289,
-          39304,
-          39315,
-          39332,
-          39338,
-          39348,
-          39357,
-          39380,
-          39392,
-          39401,
-          39409
-        ]
-      },
-      "recommendation_reasons": [
-        "支持本地或自托管运行",
-        "过去 7 天新增 77 Stars",
-        "最近仍在活跃更新",
-        "部署涉及进阶基础设施"
-      ],
-      "classification_evidence": [
-        "生态层: Agents",
-        "项目类型: Agent Framework",
-        "命中 ai agent",
-        "命中 agentic",
-        "命中 ai agent",
-        "Topics: agent, agent-native, agentic-ai, agents"
-      ],
-      "readme_excerpt": "**Docs** · **Examples** · **Intelligence** · **OpenBot** · **Discord**\n\n**CopilotKit is the open-source stack for putting AI agents in front of real users.** Bring the agent you already built, on any framework, and give it chat, generative UI, shared state, and human-in-the-loop in React, Angular, Vue, React Native, Slack, and Microsoft Teams.",
-      "readme_language": "en",
-      "readme_url": "https://github.com/CopilotKit/CopilotKit#readme",
-      "readme_hash": "b3cd01c547e389714cfc1b242a2fda215a7e6d255ee5a8b20e36cc93fbfe31f2",
-      "summary_model": null,
-      "summary_updated_at": null,
-      "content_url": "data/projects/655515393.json",
-      "guide_source": "metadata_fallback",
-      "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -13851,7 +13860,7 @@
         "webui"
       ],
       "license": "Apache-2.0",
-      "stars": 35028,
+      "stars": 35030,
       "forks": 3680,
       "open_issues": 926,
       "created_at": "2025-08-07T10:29:51Z",
@@ -13916,12 +13925,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 21,
-        "day_7": 105,
-        "day_30": 523,
-        "percent_7": 0.3,
+        "day_1": 18,
+        "day_7": 100,
+        "day_30": 525,
+        "percent_7": 0.29,
         "sparkline": [
-          34526,
           34553,
           34563,
           34574,
@@ -13950,14 +13958,15 @@
           34981,
           34995,
           35012,
-          35028
+          35028,
+          35030
         ]
       },
       "recommendation_reasons": [
         "提供 MCP Server，可直接接入 Agent",
         "适合论文检索与阅读",
         "文档中提供 Windows 支持信号",
-        "过去 7 天新增 105 Stars"
+        "过去 7 天新增 100 Stars"
       ],
       "classification_evidence": [
         "生态层: MCP & Connectors",
@@ -13976,7 +13985,7 @@
       "content_url": "data/projects/1033778670.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     },
     {
@@ -13988,7 +13997,7 @@
       "language": "Python",
       "topics": [],
       "license": "Apache-2.0",
-      "stars": 35011,
+      "stars": 35010,
       "forks": 4378,
       "open_issues": 137,
       "created_at": "2023-08-28T02:18:13Z",
@@ -14055,12 +14064,11 @@
         "penalty": 0
       },
       "growth": {
-        "day_1": 2,
+        "day_1": 0,
         "day_7": 21,
-        "day_30": 137,
+        "day_30": 136,
         "percent_7": 0.06,
         "sparkline": [
-          34887,
           34895,
           34897,
           34902,
@@ -14089,7 +14097,8 @@
           34998,
           35006,
           35011,
-          35011
+          35011,
+          35010
         ]
       },
       "recommendation_reasons": [
@@ -14113,7 +14122,7 @@
       "content_url": "data/projects/683892956.json",
       "guide_source": "metadata_fallback",
       "guide_status": "partial",
-      "guide_updated_at": "2026-12-25T22:51:01.653451Z",
+      "guide_updated_at": "2026-12-26T05:49:33.978531Z",
       "summary_status": "pending"
     }
   ]
